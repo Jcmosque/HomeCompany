@@ -4293,7 +4293,7 @@
       "site": "apify_wallapop",
       "title": "Despiece Volkswagen T-Roc 2020",
       "first_seen": "2026-07-28T09:34:17.575497+00:00",
-      "last_checked": "2026-12-02T03:53:13.715623+00:00",
+      "last_checked": "2026-12-04T15:37:37.133854+00:00",
       "status": "active",
       "current_price": 1,
       "price_history": [
@@ -8651,9 +8651,9 @@
       "site": "apify_coches_net",
       "title": "VOLKSWAGEN T-Roc Life 1.0 TSI",
       "first_seen": "2026-08-10T08:26:13.711571+00:00",
-      "last_checked": "2026-12-02T03:52:52.171939+00:00",
+      "last_checked": "2026-12-04T15:37:05.883200+00:00",
       "status": "active",
-      "current_price": 17650,
+      "current_price": 17990,
       "price_history": [
         {
           "date": "2026-08-10T08:26:13.711571+00:00",
@@ -8670,6 +8670,10 @@
         {
           "date": "2026-11-28T15:55:48.757217+00:00",
           "price": 17650
+        },
+        {
+          "date": "2026-12-04T15:37:05.883200+00:00",
+          "price": 17990
         }
       ],
       "from_search": "VW T-Roc 2022-2026, 5000-33000€"
@@ -19373,7 +19377,7 @@
       "site": "apify_coches_net",
       "title": "VOLKSWAGEN T-Roc Life 1.0 TSI",
       "first_seen": "2026-09-07T13:13:23.927801+00:00",
-      "last_checked": "2026-12-02T03:52:52.171870+00:00",
+      "last_checked": "2026-12-04T15:37:05.883278+00:00",
       "status": "active",
       "current_price": 15990,
       "price_history": [
@@ -19391,7 +19395,7 @@
       "site": "apify_coches_net",
       "title": "VOLKSWAGEN T-Roc Life 1.0 TSI",
       "first_seen": "2026-09-07T13:13:23.927809+00:00",
-      "last_checked": "2026-12-02T03:52:52.171875+00:00",
+      "last_checked": "2026-12-04T15:37:05.883283+00:00",
       "status": "active",
       "current_price": 15990,
       "price_history": [
@@ -23971,7 +23975,7 @@
       "site": "apify_wallapop",
       "title": "VOLKSWAGEN T-Roc R 2.0 TSI 4Motion DSG 300cv",
       "first_seen": "2026-09-19T11:45:58.009710+00:00",
-      "last_checked": "2026-12-02T03:53:13.715527+00:00",
+      "last_checked": "2026-12-04T15:37:37.133886+00:00",
       "status": "active",
       "current_price": 29800,
       "price_history": [
@@ -26357,7 +26361,7 @@
       "site": "apify_wallapop",
       "title": "Volkswagen T-Roc 2020 2.0 TDI 150 CV",
       "first_seen": "2026-09-25T12:31:18.143419+00:00",
-      "last_checked": "2026-12-02T03:53:13.715532+00:00",
+      "last_checked": "2026-12-04T15:37:37.133848+00:00",
       "status": "active",
       "current_price": 14990,
       "price_history": [
@@ -29461,7 +29465,7 @@
       "site": "apify_coches_net",
       "title": "VOLKSWAGEN T-Roc Life 1.0 TSI",
       "first_seen": "2026-10-04T13:00:23.146529+00:00",
-      "last_checked": "2026-12-02T03:52:52.171798+00:00",
+      "last_checked": "2026-12-04T15:37:05.883224+00:00",
       "status": "active",
       "current_price": 15990,
       "price_history": [
@@ -30685,7 +30689,7 @@
       "site": "apify_coches_net",
       "title": "VOLKSWAGEN T-Roc Cabrio Style 1.0 TSI",
       "first_seen": "2026-10-07T14:09:29.743377+00:00",
-      "last_checked": "2026-12-02T03:52:52.171880+00:00",
+      "last_checked": "2026-12-04T15:37:05.883337+00:00",
       "status": "active",
       "current_price": 17990,
       "price_history": [
@@ -30721,7 +30725,7 @@
       "site": "apify_coches_net",
       "title": "VOLKSWAGEN T-Roc RLine 1.5 TSI",
       "first_seen": "2026-10-07T14:09:29.743402+00:00",
-      "last_checked": "2026-12-02T03:52:52.171766+00:00",
+      "last_checked": "2026-12-04T15:37:05.883213+00:00",
       "status": "active",
       "current_price": 21990,
       "price_history": [
@@ -34461,7 +34465,7 @@
       "site": "apify_coches_net",
       "title": "VOLKSWAGEN T-Roc TRoc 1.0 TSI",
       "first_seen": "2026-10-16T12:03:34.377059+00:00",
-      "last_checked": "2026-12-02T03:52:52.171777+00:00",
+      "last_checked": "2026-12-04T15:37:05.883139+00:00",
       "status": "active",
       "current_price": 16980,
       "price_history": [
@@ -37003,9 +37007,9 @@
       "site": "apify_coches_net",
       "title": "VOLKSWAGEN T-Roc Advance RLine 1.5 TSI DSG",
       "first_seen": "2026-10-22T12:43:44.027637+00:00",
-      "last_checked": "2026-11-10T15:22:06.356371+00:00",
+      "last_checked": "2026-12-04T15:37:05.883182+00:00",
       "status": "active",
-      "current_price": 28750,
+      "current_price": 28500,
       "price_history": [
         {
           "date": "2026-10-22T12:43:44.027637+00:00",
@@ -37014,6 +37018,10 @@
         {
           "date": "2026-11-07T13:42:33.463322+00:00",
           "price": 28750
+        },
+        {
+          "date": "2026-12-04T15:37:05.883182+00:00",
+          "price": 28500
         }
       ],
       "from_search": "VW T-Roc 2022-2026, 5000-33000€"
@@ -38235,7 +38243,7 @@
       "site": "apify_coches_net",
       "title": "VOLKSWAGEN T-Roc Life 1.0 TSI",
       "first_seen": "2026-10-25T12:17:36.568974+00:00",
-      "last_checked": "2026-12-02T03:52:52.171852+00:00",
+      "last_checked": "2026-12-04T15:37:05.883273+00:00",
       "status": "active",
       "current_price": 20900,
       "price_history": [
@@ -38275,9 +38283,9 @@
       "site": "apify_coches_net",
       "title": "VOLKSWAGEN T-Roc Advance Style 1.0 TSI",
       "first_seen": "2026-10-25T12:17:36.569003+00:00",
-      "last_checked": "2026-12-02T03:52:52.171789+00:00",
+      "last_checked": "2026-12-04T15:37:05.883169+00:00",
       "status": "active",
-      "current_price": 16890,
+      "current_price": 15890,
       "price_history": [
         {
           "date": "2026-10-25T12:17:36.569003+00:00",
@@ -38286,6 +38294,10 @@
         {
           "date": "2026-11-28T15:55:48.757061+00:00",
           "price": 16890
+        },
+        {
+          "date": "2026-12-04T15:37:05.883169+00:00",
+          "price": 15890
         }
       ],
       "from_search": "VW T-Roc 2022-2026, 5000-33000€"
@@ -38297,7 +38309,7 @@
       "site": "apify_coches_net",
       "title": "VOLKSWAGEN T-Roc Life 1.0 TSI",
       "first_seen": "2026-10-25T12:17:36.569071+00:00",
-      "last_checked": "2026-12-02T03:52:52.171782+00:00",
+      "last_checked": "2026-12-04T15:37:05.883238+00:00",
       "status": "active",
       "current_price": 18490,
       "price_history": [
@@ -40437,7 +40449,7 @@
       "site": "apify_coches_net",
       "title": "VOLKSWAGEN T-Roc Cabrio Style 1.0 TSI",
       "first_seen": "2026-10-31T13:14:51.249969+00:00",
-      "last_checked": "2026-12-02T03:52:52.171935+00:00",
+      "last_checked": "2026-12-04T15:37:05.883375+00:00",
       "status": "active",
       "current_price": 15990,
       "price_history": [
@@ -40653,7 +40665,7 @@
       "site": "apify_wallapop",
       "title": "Mando de luces VW T-Roc, Golf VII, Tiguan, Ateca",
       "first_seen": "2026-10-31T13:15:13.970941+00:00",
-      "last_checked": "2026-10-31T13:15:13.970941+00:00",
+      "last_checked": "2026-12-04T15:37:37.133784+00:00",
       "status": "active",
       "current_price": 30,
       "price_history": [
@@ -43313,7 +43325,7 @@
       "site": "apify_coches_net",
       "title": "VOLKSWAGEN T-Roc RLine 1.5 TSI",
       "first_seen": "2026-11-07T13:42:33.463155+00:00",
-      "last_checked": "2026-12-02T03:52:52.171757+00:00",
+      "last_checked": "2026-12-04T15:37:05.883207+00:00",
       "status": "active",
       "current_price": 25990,
       "price_history": [
@@ -44949,7 +44961,7 @@
       "site": "apify_coches_net",
       "title": "VOLKSWAGEN T-Roc Life 1.0 TSI",
       "first_seen": "2026-11-10T15:22:06.356335+00:00",
-      "last_checked": "2026-12-02T03:52:52.171839+00:00",
+      "last_checked": "2026-12-04T15:37:05.883258+00:00",
       "status": "active",
       "current_price": 19990,
       "price_history": [
@@ -45097,7 +45109,7 @@
       "site": "apify_coches_net",
       "title": "VOLKSWAGEN T-Roc RLine 1.5 TSI DSG",
       "first_seen": "2026-11-10T15:22:06.356398+00:00",
-      "last_checked": "2026-11-10T15:22:06.356398+00:00",
+      "last_checked": "2026-12-04T15:37:05.883295+00:00",
       "status": "active",
       "current_price": 26900,
       "price_history": [
@@ -46181,7 +46193,7 @@
       "site": "apify_coches_net",
       "title": "VOLKSWAGEN T-Roc Advance 1.5 TSI DSG",
       "first_seen": "2026-11-13T15:02:53.651198+00:00",
-      "last_checked": "2026-12-02T03:52:52.171918+00:00",
+      "last_checked": "2026-12-04T15:37:05.883353+00:00",
       "status": "active",
       "current_price": 21990,
       "price_history": [
@@ -46221,7 +46233,7 @@
       "site": "apify_coches_net",
       "title": "VOLKSWAGEN T-Roc Mas 1.5 TSI DSG",
       "first_seen": "2026-11-13T15:02:53.651226+00:00",
-      "last_checked": "2026-12-02T03:52:52.171844+00:00",
+      "last_checked": "2026-12-04T15:37:05.883263+00:00",
       "status": "active",
       "current_price": 24390,
       "price_history": [
@@ -46239,7 +46251,7 @@
       "site": "apify_coches_net",
       "title": "VOLKSWAGEN T-Roc Life 1.5 TSI DSG",
       "first_seen": "2026-11-13T15:02:53.651264+00:00",
-      "last_checked": "2026-12-02T03:52:52.171889+00:00",
+      "last_checked": "2026-12-04T15:37:05.883164+00:00",
       "status": "active",
       "current_price": 23990,
       "price_history": [
@@ -47643,7 +47655,7 @@
       "site": "apify_coches_net",
       "title": "VOLKSWAGEN T-Roc Cabrio RLine 1.5 TSI",
       "first_seen": "2026-11-16T16:41:41.145113+00:00",
-      "last_checked": "2026-12-02T03:52:52.171820+00:00",
+      "last_checked": "2026-12-04T15:37:05.883268+00:00",
       "status": "active",
       "current_price": 29990,
       "price_history": [
@@ -48975,13 +48987,17 @@
       "site": "apify_coches_net",
       "title": "VOLKSWAGEN T-Roc Advance RLine 1.0 TSI",
       "first_seen": "2026-11-19T16:14:10.134754+00:00",
-      "last_checked": "2026-12-02T03:52:52.171793+00:00",
+      "last_checked": "2026-12-04T15:37:05.883176+00:00",
       "status": "active",
-      "current_price": 19400,
+      "current_price": 19000,
       "price_history": [
         {
           "date": "2026-11-19T16:14:10.134754+00:00",
           "price": 19400
+        },
+        {
+          "date": "2026-12-04T15:37:05.883176+00:00",
+          "price": 19000
         }
       ],
       "from_search": "VW T-Roc 2022-2026, 5000-33000€"
@@ -48993,13 +49009,17 @@
       "site": "apify_coches_net",
       "title": "VOLKSWAGEN T-Roc Advance RLine 1.0 TSI",
       "first_seen": "2026-11-19T16:14:10.134768+00:00",
-      "last_checked": "2026-12-02T03:52:52.171856+00:00",
+      "last_checked": "2026-12-04T15:37:05.883131+00:00",
       "status": "active",
-      "current_price": 19400,
+      "current_price": 19000,
       "price_history": [
         {
           "date": "2026-11-19T16:14:10.134768+00:00",
           "price": 19400
+        },
+        {
+          "date": "2026-12-04T15:37:05.883131+00:00",
+          "price": 19000
         }
       ],
       "from_search": "VW T-Roc 2022-2026, 5000-33000€"
@@ -49011,7 +49031,7 @@
       "site": "apify_coches_net",
       "title": "VOLKSWAGEN T-Roc RLine 1.5 TSI DSG",
       "first_seen": "2026-11-19T16:14:10.134780+00:00",
-      "last_checked": "2026-12-02T03:52:52.171929+00:00",
+      "last_checked": "2026-12-04T15:37:05.883159+00:00",
       "status": "active",
       "current_price": 24990,
       "price_history": [
@@ -49029,7 +49049,7 @@
       "site": "apify_coches_net",
       "title": "VOLKSWAGEN T-Roc Life 1.0 TSI",
       "first_seen": "2026-11-19T16:14:10.134804+00:00",
-      "last_checked": "2026-12-02T03:52:52.171897+00:00",
+      "last_checked": "2026-12-04T15:37:05.883348+00:00",
       "status": "active",
       "current_price": 17990,
       "price_history": [
@@ -49083,7 +49103,7 @@
       "site": "apify_coches_net",
       "title": "VOLKSWAGEN T-Roc RLine 1.5 TSI DSG",
       "first_seen": "2026-11-19T16:14:10.134848+00:00",
-      "last_checked": "2026-12-02T03:52:52.171944+00:00",
+      "last_checked": "2026-12-04T15:37:05.883391+00:00",
       "status": "active",
       "current_price": 24500,
       "price_history": [
@@ -50251,13 +50271,17 @@
       "site": "apify_coches_net",
       "title": "VOLKSWAGEN T-Roc Advance Style 1.5 TSI DSG",
       "first_seen": "2026-11-22T15:00:26.601172+00:00",
-      "last_checked": "2026-12-02T03:52:52.171865+00:00",
+      "last_checked": "2026-12-04T15:37:05.883358+00:00",
       "status": "active",
-      "current_price": 22900,
+      "current_price": 22490,
       "price_history": [
         {
           "date": "2026-11-22T15:00:26.601172+00:00",
           "price": 22900
+        },
+        {
+          "date": "2026-12-04T15:37:05.883358+00:00",
+          "price": 22490
         }
       ],
       "from_search": "VW T-Roc 2022-2026, 5000-33000€"
@@ -50305,7 +50329,7 @@
       "site": "apify_coches_net",
       "title": "VOLKSWAGEN T-Roc TRoc 1.0 TSI",
       "first_seen": "2026-11-22T15:00:26.601191+00:00",
-      "last_checked": "2026-12-02T03:52:52.171922+00:00",
+      "last_checked": "2026-12-04T15:37:05.883363+00:00",
       "status": "active",
       "current_price": 18890,
       "price_history": [
@@ -50323,7 +50347,7 @@
       "site": "apify_coches_net",
       "title": "VOLKSWAGEN T-Roc Mas 1.5 TSI DSG",
       "first_seen": "2026-11-22T15:00:26.601196+00:00",
-      "last_checked": "2026-12-02T03:52:52.171835+00:00",
+      "last_checked": "2026-12-04T15:37:05.883252+00:00",
       "status": "active",
       "current_price": 23900,
       "price_history": [
@@ -50341,7 +50365,7 @@
       "site": "apify_coches_net",
       "title": "VOLKSWAGEN T-Roc Advance 1.0 TSI",
       "first_seen": "2026-11-22T15:00:26.601210+00:00",
-      "last_checked": "2026-12-02T03:52:52.171926+00:00",
+      "last_checked": "2026-12-04T15:37:05.883194+00:00",
       "status": "active",
       "current_price": 15900,
       "price_history": [
@@ -50935,7 +50959,7 @@
       "site": "apify_coches_net",
       "title": "VOLKSWAGEN T-Roc RLine 1.5 TSI DSG",
       "first_seen": "2026-11-25T17:45:11.418420+00:00",
-      "last_checked": "2026-12-02T03:52:52.171893+00:00",
+      "last_checked": "2026-12-04T15:37:05.883342+00:00",
       "status": "active",
       "current_price": 20500,
       "price_history": [
@@ -51007,7 +51031,7 @@
       "site": "apify_wallapop",
       "title": "Volkswagen T-Roc 2020",
       "first_seen": "2026-11-25T17:45:57.168159+00:00",
-      "last_checked": "2026-12-02T03:53:13.715512+00:00",
+      "last_checked": "2026-12-04T15:37:37.133731+00:00",
       "status": "active",
       "current_price": 18500,
       "price_history": [
@@ -51799,7 +51823,7 @@
       "site": "apify_coches_net",
       "title": "VOLKSWAGEN T-Roc Advance 1.0 TSI",
       "first_seen": "2026-11-28T15:55:48.757022+00:00",
-      "last_checked": "2026-12-02T03:52:52.171830+00:00",
+      "last_checked": "2026-12-04T15:37:05.883248+00:00",
       "status": "active",
       "current_price": 15950,
       "price_history": [
@@ -51817,7 +51841,7 @@
       "site": "apify_coches_net",
       "title": "VOLKSWAGEN T-Roc Life 1.0 TSI",
       "first_seen": "2026-11-28T15:55:48.757030+00:00",
-      "last_checked": "2026-12-02T03:52:52.171848+00:00",
+      "last_checked": "2026-12-04T15:37:05.883116+00:00",
       "status": "active",
       "current_price": 20990,
       "price_history": [
@@ -51835,7 +51859,7 @@
       "site": "apify_coches_net",
       "title": "VOLKSWAGEN T-Roc Life 1.0 TSI",
       "first_seen": "2026-11-28T15:55:48.757048+00:00",
-      "last_checked": "2026-12-02T03:52:52.171815+00:00",
+      "last_checked": "2026-12-04T15:37:05.883228+00:00",
       "status": "active",
       "current_price": 20390,
       "price_history": [
@@ -51979,7 +52003,7 @@
       "site": "apify_wallapop",
       "title": "Volkswagen T-Roc 2020",
       "first_seen": "2026-11-28T15:56:13.975719+00:00",
-      "last_checked": "2026-12-02T03:53:13.715462+00:00",
+      "last_checked": "2026-12-04T15:37:37.133751+00:00",
       "status": "active",
       "current_price": 9500,
       "price_history": [
@@ -52591,7 +52615,7 @@
       "site": "apify_coches_net",
       "title": "VOLKSWAGEN T-Roc RLine 1.5 TSI DSG",
       "first_seen": "2026-12-02T03:52:52.171771+00:00",
-      "last_checked": "2026-12-02T03:52:52.171771+00:00",
+      "last_checked": "2026-12-04T15:37:05.883219+00:00",
       "status": "active",
       "current_price": 23900,
       "price_history": [
@@ -52627,7 +52651,7 @@
       "site": "apify_coches_net",
       "title": "VOLKSWAGEN T-Roc Life 1.0 TSI",
       "first_seen": "2026-12-02T03:52:52.171810+00:00",
-      "last_checked": "2026-12-02T03:52:52.171810+00:00",
+      "last_checked": "2026-12-04T15:37:05.883242+00:00",
       "status": "active",
       "current_price": 19300,
       "price_history": [
@@ -52645,7 +52669,7 @@
       "site": "apify_coches_net",
       "title": "VOLKSWAGEN T-Roc Edition 1.0 TSI",
       "first_seen": "2026-12-02T03:52:52.171824+00:00",
-      "last_checked": "2026-12-02T03:52:52.171824+00:00",
+      "last_checked": "2026-12-04T15:37:05.883233+00:00",
       "status": "active",
       "current_price": 20800,
       "price_history": [
@@ -52789,7 +52813,7 @@
       "site": "apify_wallapop",
       "title": "Traspaso Renting Volkswagen T-Roc",
       "first_seen": "2026-12-02T03:53:13.715446+00:00",
-      "last_checked": "2026-12-02T03:53:13.715446+00:00",
+      "last_checked": "2026-12-04T15:37:37.133757+00:00",
       "status": "active",
       "current_price": 370,
       "price_history": [
@@ -52825,7 +52849,7 @@
       "site": "apify_wallapop",
       "title": "Volkswagen T-Roc Advance 2.0 TDI 110kW (150CV) DSG",
       "first_seen": "2026-12-02T03:53:13.715466+00:00",
-      "last_checked": "2026-12-02T03:53:13.715466+00:00",
+      "last_checked": "2026-12-04T15:37:37.133891+00:00",
       "status": "active",
       "current_price": 17500,
       "price_history": [
@@ -52843,7 +52867,7 @@
       "site": "apify_wallapop",
       "title": "Volkswagen T-Roc 2020",
       "first_seen": "2026-12-02T03:53:13.715477+00:00",
-      "last_checked": "2026-12-02T03:53:13.715477+00:00",
+      "last_checked": "2026-12-04T15:37:37.133916+00:00",
       "status": "active",
       "current_price": 6690,
       "price_history": [
@@ -52933,7 +52957,7 @@
       "site": "apify_wallapop",
       "title": "Faro LED para Volkswagen T-Roc",
       "first_seen": "2026-12-02T03:53:13.715516+00:00",
-      "last_checked": "2026-12-02T03:53:13.715516+00:00",
+      "last_checked": "2026-12-04T15:37:37.133746+00:00",
       "status": "active",
       "current_price": 175,
       "price_history": [
@@ -52987,7 +53011,7 @@
       "site": "apify_wallapop",
       "title": "Guarnecido 2ga863459 volkswagen t-roc * 104345",
       "first_seen": "2026-12-02T03:53:13.715542+00:00",
-      "last_checked": "2026-12-02T03:53:13.715542+00:00",
+      "last_checked": "2026-12-04T15:37:37.133928+00:00",
       "status": "active",
       "current_price": 36.3,
       "price_history": [
@@ -53203,13 +53227,17 @@
       "site": "apify_wallapop",
       "title": "Volkswagen T-Roc 2.0 TDI Life",
       "first_seen": "2026-12-02T03:53:13.715603+00:00",
-      "last_checked": "2026-12-02T03:53:13.715603+00:00",
+      "last_checked": "2026-12-04T15:37:37.133953+00:00",
       "status": "active",
-      "current_price": 16699,
+      "current_price": 16299,
       "price_history": [
         {
           "date": "2026-12-02T03:53:13.715603+00:00",
           "price": 16699
+        },
+        {
+          "date": "2026-12-04T15:37:37.133953+00:00",
+          "price": 16299
         }
       ],
       "from_search": "Wallapop T-Roc <33000€"
@@ -53419,7 +53447,7 @@
       "site": "apify_wallapop",
       "title": "96420 aletín del der 2ga854732 volkswagen t-roc *",
       "first_seen": "2026-12-02T03:53:13.715678+00:00",
-      "last_checked": "2026-12-02T03:53:13.715678+00:00",
+      "last_checked": "2026-12-04T15:37:37.134018+00:00",
       "status": "active",
       "current_price": 60.5,
       "price_history": [
@@ -53483,488 +53511,1415 @@
         }
       ],
       "from_search": "Wallapop T-Roc <33000€"
+    },
+    "92a08d5a336aec57": {
+      "id": "92a08d5a336aec57",
+      "url": "https://www.coches.net/volkswagen-t-roc-mas-15-tsi-110kw-150cv-dsg-5p-gasolina-2024-en-barcelona-72098241-covo.aspx",
+      "label": "[Búsqueda: VW T-Roc 2022-2026, 5000-33000€]",
+      "site": "apify_coches_net",
+      "title": "VOLKSWAGEN T-Roc Mas 1.5 TSI DSG",
+      "first_seen": "2026-12-04T15:37:05.883057+00:00",
+      "last_checked": "2026-12-04T15:37:05.883057+00:00",
+      "status": "active",
+      "current_price": 26400,
+      "price_history": [
+        {
+          "date": "2026-12-04T15:37:05.883057+00:00",
+          "price": 26400
+        }
+      ],
+      "from_search": "VW T-Roc 2022-2026, 5000-33000€"
+    },
+    "948735599d8d3abf": {
+      "id": "948735599d8d3abf",
+      "url": "https://www.coches.net/volkswagen-t-roc-life-10-tsi-81kw-110cv-5p-gasolina-2024-en-las-palmas-71963146-covo.aspx",
+      "label": "[Búsqueda: VW T-Roc 2022-2026, 5000-33000€]",
+      "site": "apify_coches_net",
+      "title": "VOLKSWAGEN T-Roc Life 1.0 TSI",
+      "first_seen": "2026-12-04T15:37:05.883083+00:00",
+      "last_checked": "2026-12-04T15:37:05.883083+00:00",
+      "status": "active",
+      "current_price": 16990,
+      "price_history": [
+        {
+          "date": "2026-12-04T15:37:05.883083+00:00",
+          "price": 16990
+        }
+      ],
+      "from_search": "VW T-Roc 2022-2026, 5000-33000€"
+    },
+    "484926bbe6df7560": {
+      "id": "484926bbe6df7560",
+      "url": "https://www.coches.net/volkswagen-t-roc-mas-10-tsi-85kw-115cv-5p-gasolina-2024-en-huesca-71655350-covo.aspx",
+      "label": "[Búsqueda: VW T-Roc 2022-2026, 5000-33000€]",
+      "site": "apify_coches_net",
+      "title": "VOLKSWAGEN T-Roc Mas 1.0 TSI",
+      "first_seen": "2026-12-04T15:37:05.883094+00:00",
+      "last_checked": "2026-12-04T15:37:05.883094+00:00",
+      "status": "active",
+      "current_price": 18790,
+      "price_history": [
+        {
+          "date": "2026-12-04T15:37:05.883094+00:00",
+          "price": 18790
+        }
+      ],
+      "from_search": "VW T-Roc 2022-2026, 5000-33000€"
+    },
+    "4b69348625ccf8dc": {
+      "id": "4b69348625ccf8dc",
+      "url": "https://www.coches.net/volkswagen-t-roc-life-10-tsi-81kw-110cv-5p-gasolina-2022-en-sevilla-71841593-covo.aspx",
+      "label": "[Búsqueda: VW T-Roc 2022-2026, 5000-33000€]",
+      "site": "apify_coches_net",
+      "title": "VOLKSWAGEN T-Roc Life 1.0 TSI",
+      "first_seen": "2026-12-04T15:37:05.883101+00:00",
+      "last_checked": "2026-12-04T15:37:05.883101+00:00",
+      "status": "active",
+      "current_price": 19900,
+      "price_history": [
+        {
+          "date": "2026-12-04T15:37:05.883101+00:00",
+          "price": 19900
+        }
+      ],
+      "from_search": "VW T-Roc 2022-2026, 5000-33000€"
+    },
+    "db6b52b64dc9d543": {
+      "id": "db6b52b64dc9d543",
+      "url": "https://www.coches.net/volkswagen-t-roc-cabrio-rline-15-tsi-110kw-150cv-2p-gasolina-2024-en-malaga-71785159-covo.aspx",
+      "label": "[Búsqueda: VW T-Roc 2022-2026, 5000-33000€]",
+      "site": "apify_coches_net",
+      "title": "VOLKSWAGEN T-Roc Cabrio RLine 1.5 TSI",
+      "first_seen": "2026-12-04T15:37:05.883108+00:00",
+      "last_checked": "2026-12-04T15:37:05.883108+00:00",
+      "status": "active",
+      "current_price": 27999,
+      "price_history": [
+        {
+          "date": "2026-12-04T15:37:05.883108+00:00",
+          "price": 27999
+        }
+      ],
+      "from_search": "VW T-Roc 2022-2026, 5000-33000€"
+    },
+    "3b90df8cd7484d49": {
+      "id": "3b90df8cd7484d49",
+      "url": "https://www.coches.net/volkswagen-t-roc-troc-10-tsi-81kw-110cv-5p-gasolina-2024-en-malaga-72124677-covo.aspx",
+      "label": "[Búsqueda: VW T-Roc 2022-2026, 5000-33000€]",
+      "site": "apify_coches_net",
+      "title": "VOLKSWAGEN T-Roc TRoc 1.0 TSI",
+      "first_seen": "2026-12-04T15:37:05.883123+00:00",
+      "last_checked": "2026-12-04T15:37:05.883123+00:00",
+      "status": "active",
+      "current_price": 18890,
+      "price_history": [
+        {
+          "date": "2026-12-04T15:37:05.883123+00:00",
+          "price": 18890
+        }
+      ],
+      "from_search": "VW T-Roc 2022-2026, 5000-33000€"
+    },
+    "1f8742719751fe43": {
+      "id": "1f8742719751fe43",
+      "url": "https://www.coches.net/volkswagen-t-roc-rline-20-tsi-140kw-190cv-4-mot-dsg-5p-gasolina-2022-en-barcelona-72061671-covo.aspx",
+      "label": "[Búsqueda: VW T-Roc 2022-2026, 5000-33000€]",
+      "site": "apify_coches_net",
+      "title": "VOLKSWAGEN T-Roc RLine 2.0 TSI 4 Mot DSG",
+      "first_seen": "2026-12-04T15:37:05.883145+00:00",
+      "last_checked": "2026-12-04T15:37:05.883145+00:00",
+      "status": "active",
+      "current_price": 30750,
+      "price_history": [
+        {
+          "date": "2026-12-04T15:37:05.883145+00:00",
+          "price": 30750
+        }
+      ],
+      "from_search": "VW T-Roc 2022-2026, 5000-33000€"
+    },
+    "d22c108d38d5fcd2": {
+      "id": "d22c108d38d5fcd2",
+      "url": "https://www.coches.net/volkswagen-t-roc-troc-10-tsi-81kw-110cv-5p-gasolina-2024-en-malaga-72124679-covo.aspx",
+      "label": "[Búsqueda: VW T-Roc 2022-2026, 5000-33000€]",
+      "site": "apify_coches_net",
+      "title": "VOLKSWAGEN T-Roc TRoc 1.0 TSI",
+      "first_seen": "2026-12-04T15:37:05.883152+00:00",
+      "last_checked": "2026-12-04T15:37:05.883152+00:00",
+      "status": "active",
+      "current_price": 18890,
+      "price_history": [
+        {
+          "date": "2026-12-04T15:37:05.883152+00:00",
+          "price": 18890
+        }
+      ],
+      "from_search": "VW T-Roc 2022-2026, 5000-33000€"
+    },
+    "0d348afa8a1c002f": {
+      "id": "0d348afa8a1c002f",
+      "url": "https://www.coches.net/volkswagen-t-roc-rline-10-tsi-85kw-115cv-5p-gasolina-2025-en-cantabria-62524601-covo.aspx",
+      "label": "[Búsqueda: VW T-Roc 2022-2026, 5000-33000€]",
+      "site": "apify_coches_net",
+      "title": "VOLKSWAGEN T-Roc RLine 1.0 TSI",
+      "first_seen": "2026-12-04T15:37:05.883187+00:00",
+      "last_checked": "2026-12-04T15:37:05.883187+00:00",
+      "status": "active",
+      "current_price": 26450,
+      "price_history": [
+        {
+          "date": "2026-12-04T15:37:05.883187+00:00",
+          "price": 26450
+        }
+      ],
+      "from_search": "VW T-Roc 2022-2026, 5000-33000€"
+    },
+    "2ba4046c01367fa4": {
+      "id": "2ba4046c01367fa4",
+      "url": "https://www.coches.net/volkswagen-t-roc-dark-line-15-tsi-110kw-150cv-dsg-5p-gasolina-2026-en-a-coruna-72010995-covo.aspx",
+      "label": "[Búsqueda: VW T-Roc 2022-2026, 5000-33000€]",
+      "site": "apify_coches_net",
+      "title": "VOLKSWAGEN T-Roc Dark Line 1.5 TSI DSG",
+      "first_seen": "2026-12-04T15:37:05.883288+00:00",
+      "last_checked": "2026-12-04T15:37:05.883288+00:00",
+      "status": "active",
+      "current_price": 25900,
+      "price_history": [
+        {
+          "date": "2026-12-04T15:37:05.883288+00:00",
+          "price": 25900
+        }
+      ],
+      "from_search": "VW T-Roc 2022-2026, 5000-33000€"
+    },
+    "4a22b48dc8991fc0": {
+      "id": "4a22b48dc8991fc0",
+      "url": "https://www.coches.net/volkswagen-t-roc-cabrio-rline-15-tsi-110kw-150cv-2p-gasolina-2024-en-granada-71873903-covo.aspx",
+      "label": "[Búsqueda: VW T-Roc 2022-2026, 5000-33000€]",
+      "site": "apify_coches_net",
+      "title": "VOLKSWAGEN T-Roc Cabrio RLine 1.5 TSI",
+      "first_seen": "2026-12-04T15:37:05.883300+00:00",
+      "last_checked": "2026-12-04T15:37:05.883300+00:00",
+      "status": "active",
+      "current_price": 27999,
+      "price_history": [
+        {
+          "date": "2026-12-04T15:37:05.883300+00:00",
+          "price": 27999
+        }
+      ],
+      "from_search": "VW T-Roc 2022-2026, 5000-33000€"
+    },
+    "c3b6abe4eea6614b": {
+      "id": "c3b6abe4eea6614b",
+      "url": "https://www.coches.net/volkswagen-t-roc-life-10-tsi-81kw-110cv-5p-gasolina-2022-en-valencia-72131176-covo.aspx",
+      "label": "[Búsqueda: VW T-Roc 2022-2026, 5000-33000€]",
+      "site": "apify_coches_net",
+      "title": "VOLKSWAGEN T-Roc Life 1.0 TSI",
+      "first_seen": "2026-12-04T15:37:05.883330+00:00",
+      "last_checked": "2026-12-04T15:37:05.883330+00:00",
+      "status": "active",
+      "current_price": 16490,
+      "price_history": [
+        {
+          "date": "2026-12-04T15:37:05.883330+00:00",
+          "price": 16490
+        }
+      ],
+      "from_search": "VW T-Roc 2022-2026, 5000-33000€"
+    },
+    "0c74fd41caefe846": {
+      "id": "0c74fd41caefe846",
+      "url": "https://www.coches.net/volkswagen-t-roc-life-10-tsi-81kw-110cv-5p-gasolina-2023-en-barcelona-72138340-covo.aspx",
+      "label": "[Búsqueda: VW T-Roc 2022-2026, 5000-33000€]",
+      "site": "apify_coches_net",
+      "title": "VOLKSWAGEN T-Roc Life 1.0 TSI",
+      "first_seen": "2026-12-04T15:37:05.883368+00:00",
+      "last_checked": "2026-12-04T15:37:05.883368+00:00",
+      "status": "active",
+      "current_price": 18700,
+      "price_history": [
+        {
+          "date": "2026-12-04T15:37:05.883368+00:00",
+          "price": 18700
+        }
+      ],
+      "from_search": "VW T-Roc 2022-2026, 5000-33000€"
+    },
+    "f47ff787479102c2": {
+      "id": "f47ff787479102c2",
+      "url": "https://www.coches.net/volkswagen-t-roc-advance-10-tsi-81kw-110cv-5p-gasolina-2022-en-asturias-72135919-covo.aspx",
+      "label": "[Búsqueda: VW T-Roc 2022-2026, 5000-33000€]",
+      "site": "apify_coches_net",
+      "title": "VOLKSWAGEN T-Roc Advance 1.0 TSI",
+      "first_seen": "2026-12-04T15:37:05.883380+00:00",
+      "last_checked": "2026-12-04T15:37:05.883380+00:00",
+      "status": "active",
+      "current_price": 16990,
+      "price_history": [
+        {
+          "date": "2026-12-04T15:37:05.883380+00:00",
+          "price": 16990
+        }
+      ],
+      "from_search": "VW T-Roc 2022-2026, 5000-33000€"
+    },
+    "6b3db00215aadb61": {
+      "id": "6b3db00215aadb61",
+      "url": "https://www.coches.net/volkswagen-t-roc-life-15-tsi-110kw-150cv-dsg-5p-gasolina-2023-en-madrid-72139492-covo.aspx",
+      "label": "[Búsqueda: VW T-Roc 2022-2026, 5000-33000€]",
+      "site": "apify_coches_net",
+      "title": "VOLKSWAGEN T-Roc Life 1.5 TSI DSG",
+      "first_seen": "2026-12-04T15:37:05.883396+00:00",
+      "last_checked": "2026-12-04T15:37:05.883396+00:00",
+      "status": "active",
+      "current_price": 22900,
+      "price_history": [
+        {
+          "date": "2026-12-04T15:37:05.883396+00:00",
+          "price": 22900
+        }
+      ],
+      "from_search": "VW T-Roc 2022-2026, 5000-33000€"
+    },
+    "d55eb43f22bbc4ba": {
+      "id": "d55eb43f22bbc4ba",
+      "url": "https://es.wallapop.com/item/volkswagen-t-roc-2024-1331013059",
+      "label": "[Búsqueda: Wallapop T-Roc <33000€]",
+      "site": "apify_wallapop",
+      "title": "Volkswagen T-Roc 2024",
+      "first_seen": "2026-12-04T15:37:37.133698+00:00",
+      "last_checked": "2026-12-04T15:37:37.133698+00:00",
+      "status": "active",
+      "current_price": 1,
+      "price_history": [
+        {
+          "date": "2026-12-04T15:37:37.133698+00:00",
+          "price": 1
+        }
+      ],
+      "from_search": "Wallapop T-Roc <33000€"
+    },
+    "344cc27091be2ed9": {
+      "id": "344cc27091be2ed9",
+      "url": "https://es.wallapop.com/item/muelles-originales-vw-t-roc-r-line-1331208388",
+      "label": "[Búsqueda: Wallapop T-Roc <33000€]",
+      "site": "apify_wallapop",
+      "title": "Muelles Originales VW T-Roc R-Line",
+      "first_seen": "2026-12-04T15:37:37.133722+00:00",
+      "last_checked": "2026-12-04T15:37:37.133722+00:00",
+      "status": "active",
+      "current_price": 90,
+      "price_history": [
+        {
+          "date": "2026-12-04T15:37:37.133722+00:00",
+          "price": 90
+        }
+      ],
+      "from_search": "Wallapop T-Roc <33000€"
+    },
+    "ccb2b457d45d7a7f": {
+      "id": "ccb2b457d45d7a7f",
+      "url": "https://es.wallapop.com/item/volkswagen-t-roc-2020-1331020705",
+      "label": "[Búsqueda: Wallapop T-Roc <33000€]",
+      "site": "apify_wallapop",
+      "title": "Volkswagen T-Roc 2020",
+      "first_seen": "2026-12-04T15:37:37.133737+00:00",
+      "last_checked": "2026-12-04T15:37:37.133737+00:00",
+      "status": "active",
+      "current_price": 10900,
+      "price_history": [
+        {
+          "date": "2026-12-04T15:37:37.133737+00:00",
+          "price": 10900
+        }
+      ],
+      "from_search": "Wallapop T-Roc <33000€"
+    },
+    "d92cadeea39169a9": {
+      "id": "d92cadeea39169a9",
+      "url": "https://es.wallapop.com/item/faro-led-volkswagen-t-roc-1330874001",
+      "label": "[Búsqueda: Wallapop T-Roc <33000€]",
+      "site": "apify_wallapop",
+      "title": "Faro derecho Volkswagen T-Roc 2019",
+      "first_seen": "2026-12-04T15:37:37.133762+00:00",
+      "last_checked": "2026-12-04T15:37:37.133762+00:00",
+      "status": "active",
+      "current_price": 500,
+      "price_history": [
+        {
+          "date": "2026-12-04T15:37:37.133762+00:00",
+          "price": 500
+        }
+      ],
+      "from_search": "Wallapop T-Roc <33000€"
+    },
+    "984ce25b7315c977": {
+      "id": "984ce25b7315c977",
+      "url": "https://es.wallapop.com/item/modulo-electronico-faro-vw-t-roc-2ga941479-1331091487",
+      "label": "[Búsqueda: Wallapop T-Roc <33000€]",
+      "site": "apify_wallapop",
+      "title": "Módulo electrónico faro VW T-Roc 2GA941479",
+      "first_seen": "2026-12-04T15:37:37.133770+00:00",
+      "last_checked": "2026-12-04T15:37:37.133770+00:00",
+      "status": "active",
+      "current_price": 70,
+      "price_history": [
+        {
+          "date": "2026-12-04T15:37:37.133770+00:00",
+          "price": 70
+        }
+      ],
+      "from_search": "Wallapop T-Roc <33000€"
+    },
+    "6b84165b1087796d": {
+      "id": "6b84165b1087796d",
+      "url": "https://es.wallapop.com/item/derivabrisas-traseros-para-volkswagen-t-roc-1331220674",
+      "label": "[Búsqueda: Wallapop T-Roc <33000€]",
+      "site": "apify_wallapop",
+      "title": "DERIVABRISAS TRASEROS PARA VOLKSWAGEN T-ROC",
+      "first_seen": "2026-12-04T15:37:37.133777+00:00",
+      "last_checked": "2026-12-04T15:37:37.133777+00:00",
+      "status": "active",
+      "current_price": 35,
+      "price_history": [
+        {
+          "date": "2026-12-04T15:37:37.133777+00:00",
+          "price": 35
+        }
+      ],
+      "from_search": "Wallapop T-Roc <33000€"
+    },
+    "d63b074232c228d9": {
+      "id": "d63b074232c228d9",
+      "url": "https://es.wallapop.com/item/tapa-remolque-parachoques-delantero-imprimado-para-volkswagen-t-roc-2017-1330493539",
+      "label": "[Búsqueda: Wallapop T-Roc <33000€]",
+      "site": "apify_wallapop",
+      "title": "Tapa Remolque Parachoques Delantero Imprimado para Volkswagen T-ROC 2017",
+      "first_seen": "2026-12-04T15:37:37.133789+00:00",
+      "last_checked": "2026-12-04T15:37:37.133789+00:00",
+      "status": "active",
+      "current_price": 20,
+      "price_history": [
+        {
+          "date": "2026-12-04T15:37:37.133789+00:00",
+          "price": 20
+        }
+      ],
+      "from_search": "Wallapop T-Roc <33000€"
+    },
+    "064cbd3694c0d632": {
+      "id": "064cbd3694c0d632",
+      "url": "https://es.wallapop.com/item/159282-pase-de-2ga810972-volkswagen-t-roc-a11-d11-1331015828",
+      "label": "[Búsqueda: Wallapop T-Roc <33000€]",
+      "site": "apify_wallapop",
+      "title": "159282 pase de 2ga810972 volkswagen t-roc a11 d11",
+      "first_seen": "2026-12-04T15:37:37.133796+00:00",
+      "last_checked": "2026-12-04T15:37:37.133796+00:00",
+      "status": "active",
+      "current_price": 39.86,
+      "price_history": [
+        {
+          "date": "2026-12-04T15:37:37.133796+00:00",
+          "price": 39.86
+        }
+      ],
+      "from_search": "Wallapop T-Roc <33000€"
+    },
+    "77ac7fb8ac0ec901": {
+      "id": "77ac7fb8ac0ec901",
+      "url": "https://es.wallapop.com/item/retrovisor-completo-derecho-para-volkswagen-t-roc-1331218156",
+      "label": "[Búsqueda: Wallapop T-Roc <33000€]",
+      "site": "apify_wallapop",
+      "title": "RETROVISOR COMPLETO DERECHO PARA VOLKSWAGEN T-ROC",
+      "first_seen": "2026-12-04T15:37:37.133802+00:00",
+      "last_checked": "2026-12-04T15:37:37.133802+00:00",
+      "status": "active",
+      "current_price": 240,
+      "price_history": [
+        {
+          "date": "2026-12-04T15:37:37.133802+00:00",
+          "price": 240
+        }
+      ],
+      "from_search": "Wallapop T-Roc <33000€"
+    },
+    "d62438053d766d96": {
+      "id": "d62438053d766d96",
+      "url": "https://es.wallapop.com/item/retrovisor-completo-izquierdo-para-volkswagen-t-roc-1331218163",
+      "label": "[Búsqueda: Wallapop T-Roc <33000€]",
+      "site": "apify_wallapop",
+      "title": "RETROVISOR COMPLETO IZQUIERDO PARA VOLKSWAGEN T-ROC",
+      "first_seen": "2026-12-04T15:37:37.133808+00:00",
+      "last_checked": "2026-12-04T15:37:37.133808+00:00",
+      "status": "active",
+      "current_price": 240,
+      "price_history": [
+        {
+          "date": "2026-12-04T15:37:37.133808+00:00",
+          "price": 240
+        }
+      ],
+      "from_search": "Wallapop T-Roc <33000€"
+    },
+    "6dba8592d5a6f05b": {
+      "id": "6dba8592d5a6f05b",
+      "url": "https://es.wallapop.com/item/volkswagen-alfombra-maletero-t-roc-dark-1-16v-5493-1331036016",
+      "label": "[Búsqueda: Wallapop T-Roc <33000€]",
+      "site": "apify_wallapop",
+      "title": "Volkswagen alfombra maletero t-roc dark 1 16v 5493",
+      "first_seen": "2026-12-04T15:37:37.133816+00:00",
+      "last_checked": "2026-12-04T15:37:37.133816+00:00",
+      "status": "active",
+      "current_price": 47.56,
+      "price_history": [
+        {
+          "date": "2026-12-04T15:37:37.133816+00:00",
+          "price": 47.56
+        }
+      ],
+      "from_search": "Wallapop T-Roc <33000€"
+    },
+    "a44d077e7d7484c2": {
+      "id": "a44d077e7d7484c2",
+      "url": "https://es.wallapop.com/item/rejilla-con-moldura-cromada-para-volkswagen-t-roc-2017-1330493391",
+      "label": "[Búsqueda: Wallapop T-Roc <33000€]",
+      "site": "apify_wallapop",
+      "title": "Rejilla Con Moldura Cromada para Volkswagen T-ROC 2017",
+      "first_seen": "2026-12-04T15:37:37.133822+00:00",
+      "last_checked": "2026-12-04T15:37:37.133822+00:00",
+      "status": "active",
+      "current_price": 74,
+      "price_history": [
+        {
+          "date": "2026-12-04T15:37:37.133822+00:00",
+          "price": 74
+        }
+      ],
+      "from_search": "Wallapop T-Roc <33000€"
+    },
+    "3b165dccbadc86a6": {
+      "id": "3b165dccbadc86a6",
+      "url": "https://es.wallapop.com/item/carcasa-de-retrovisor-izquierdo-o-derecho-imprimado-con-angulo-muerto-para-volkswagen-t-cross-2024-t-roc-2022-y-taigo-1330746323",
+      "label": "[Búsqueda: Wallapop T-Roc <33000€]",
+      "site": "apify_wallapop",
+      "title": "Carcasa de retrovisor IZQUIERDO O DERECHO Imprimado Con Angulo Muerto para Volkswagen T-CROSS 2024, T-ROC 2022 y TAIGO",
+      "first_seen": "2026-12-04T15:37:37.133828+00:00",
+      "last_checked": "2026-12-04T15:37:37.133828+00:00",
+      "status": "active",
+      "current_price": 38,
+      "price_history": [
+        {
+          "date": "2026-12-04T15:37:37.133828+00:00",
+          "price": 38
+        }
+      ],
+      "from_search": "Wallapop T-Roc <33000€"
+    },
+    "4f4913b6d7f62cbc": {
+      "id": "4f4913b6d7f62cbc",
+      "url": "https://es.wallapop.com/item/159103-rejilla-2ga819703-volkswagen-t-roc-a11-d11-1331020721",
+      "label": "[Búsqueda: Wallapop T-Roc <33000€]",
+      "site": "apify_wallapop",
+      "title": "159103 rejilla 2ga819703 volkswagen t-roc a11 d11",
+      "first_seen": "2026-12-04T15:37:37.133835+00:00",
+      "last_checked": "2026-12-04T15:37:37.133835+00:00",
+      "status": "active",
+      "current_price": 70.11,
+      "price_history": [
+        {
+          "date": "2026-12-04T15:37:37.133835+00:00",
+          "price": 70.11
+        }
+      ],
+      "from_search": "Wallapop T-Roc <33000€"
+    },
+    "98716f22fcb2e2d3": {
+      "id": "98716f22fcb2e2d3",
+      "url": "https://es.wallapop.com/item/volkswagen-158931-cerradura-5tb837015e-t-roc-a11-1331033735",
+      "label": "[Búsqueda: Wallapop T-Roc <33000€]",
+      "site": "apify_wallapop",
+      "title": "Volkswagen 158931 cerradura 5tb837015e t-roc (a11,",
+      "first_seen": "2026-12-04T15:37:37.133841+00:00",
+      "last_checked": "2026-12-04T15:37:37.133841+00:00",
+      "status": "active",
+      "current_price": 106.41,
+      "price_history": [
+        {
+          "date": "2026-12-04T15:37:37.133841+00:00",
+          "price": 106.41
+        }
+      ],
+      "from_search": "Wallapop T-Roc <33000€"
+    },
+    "899558db4ab665ae": {
+      "id": "899558db4ab665ae",
+      "url": "https://es.wallapop.com/item/moldura-aleta-delantera-izquierda-o-derecha-para-volkswagen-t-roc-2017-1330493464",
+      "label": "[Búsqueda: Wallapop T-Roc <33000€]",
+      "site": "apify_wallapop",
+      "title": "Moldura Aleta Delantera IZQUIERDA O DERECHA para Volkswagen T-ROC 2017",
+      "first_seen": "2026-12-04T15:37:37.133859+00:00",
+      "last_checked": "2026-12-04T15:37:37.133859+00:00",
+      "status": "active",
+      "current_price": 50,
+      "price_history": [
+        {
+          "date": "2026-12-04T15:37:37.133859+00:00",
+          "price": 50
+        }
+      ],
+      "from_search": "Wallapop T-Roc <33000€"
+    },
+    "dfc32ba2bc688564": {
+      "id": "dfc32ba2bc688564",
+      "url": "https://es.wallapop.com/item/sonda-lambda-volkswagen-volkswagen-t-roc-2017-0-1330324284",
+      "label": "[Búsqueda: Wallapop T-Roc <33000€]",
+      "site": "apify_wallapop",
+      "title": "SONDA LAMBDA VOLKSWAGEN VOLKSWAGEN T-ROC 2017-0",
+      "first_seen": "2026-12-04T15:37:37.133866+00:00",
+      "last_checked": "2026-12-04T15:37:37.133866+00:00",
+      "status": "active",
+      "current_price": 45.97,
+      "price_history": [
+        {
+          "date": "2026-12-04T15:37:37.133866+00:00",
+          "price": 45.97
+        }
+      ],
+      "from_search": "Wallapop T-Roc <33000€"
+    },
+    "515a763eb4d7f054": {
+      "id": "515a763eb4d7f054",
+      "url": "https://es.wallapop.com/item/volkswagen-2886151-elevalunas-2ga837461f-t-roc-1330907429",
+      "label": "[Búsqueda: Wallapop T-Roc <33000€]",
+      "site": "apify_wallapop",
+      "title": "Volkswagen 2886151 elevalunas 2ga837461f t-roc",
+      "first_seen": "2026-12-04T15:37:37.133873+00:00",
+      "last_checked": "2026-12-04T15:37:37.133873+00:00",
+      "status": "active",
+      "current_price": 64.06,
+      "price_history": [
+        {
+          "date": "2026-12-04T15:37:37.133873+00:00",
+          "price": 64.06
+        }
+      ],
+      "from_search": "Wallapop T-Roc <33000€"
+    },
+    "7792bb8920742560": {
+      "id": "7792bb8920742560",
+      "url": "https://es.wallapop.com/item/cristal-retrovisor-derecho-termico-convexo-para-volkswagen-t-roc-2017-1330493336",
+      "label": "[Búsqueda: Wallapop T-Roc <33000€]",
+      "site": "apify_wallapop",
+      "title": "Cristal Retrovisor Derecho Termico, Convexo para Volkswagen T-ROC 2017",
+      "first_seen": "2026-12-04T15:37:37.133879+00:00",
+      "last_checked": "2026-12-04T15:37:37.133879+00:00",
+      "status": "active",
+      "current_price": 31,
+      "price_history": [
+        {
+          "date": "2026-12-04T15:37:37.133879+00:00",
+          "price": 31
+        }
+      ],
+      "from_search": "Wallapop T-Roc <33000€"
+    },
+    "4e3d2c76c568ebf1": {
+      "id": "4e3d2c76c568ebf1",
+      "url": "https://es.wallapop.com/item/tapa-gancho-paragolpes-delantero-imprimado-para-volkswagen-t-roc-2022-1330493720",
+      "label": "[Búsqueda: Wallapop T-Roc <33000€]",
+      "site": "apify_wallapop",
+      "title": "Tapa Gancho Paragolpes Delantero Imprimado para Volkswagen T-ROC 2022",
+      "first_seen": "2026-12-04T15:37:37.133896+00:00",
+      "last_checked": "2026-12-04T15:37:37.133896+00:00",
+      "status": "active",
+      "current_price": 30,
+      "price_history": [
+        {
+          "date": "2026-12-04T15:37:37.133896+00:00",
+          "price": 30
+        }
+      ],
+      "from_search": "Wallapop T-Roc <33000€"
+    },
+    "aa1b409ce719cff4": {
+      "id": "aa1b409ce719cff4",
+      "url": "https://es.wallapop.com/item/cristal-retrovisor-izquierdo-termico-asferico-para-volkswagen-t-roc-2017-1330493349",
+      "label": "[Búsqueda: Wallapop T-Roc <33000€]",
+      "site": "apify_wallapop",
+      "title": "Cristal Retrovisor Izquierdo, Termico Asferico para Volkswagen T-ROC 2017",
+      "first_seen": "2026-12-04T15:37:37.133902+00:00",
+      "last_checked": "2026-12-04T15:37:37.133902+00:00",
+      "status": "active",
+      "current_price": 30,
+      "price_history": [
+        {
+          "date": "2026-12-04T15:37:37.133902+00:00",
+          "price": 30
+        }
+      ],
+      "from_search": "Wallapop T-Roc <33000€"
+    },
+    "08c62724d4650ccb": {
+      "id": "08c62724d4650ccb",
+      "url": "https://es.wallapop.com/item/moldura-izquierda-o-derecha-paragolpes-delantero-cromado-para-volkswagen-t-roc-2017-1330493458",
+      "label": "[Búsqueda: Wallapop T-Roc <33000€]",
+      "site": "apify_wallapop",
+      "title": "Moldura IZQUIERDA O DERECHA Paragolpes Delantero (Cromado) para Volkswagen T-ROC 2017",
+      "first_seen": "2026-12-04T15:37:37.133909+00:00",
+      "last_checked": "2026-12-04T15:37:37.133909+00:00",
+      "status": "active",
+      "current_price": 37,
+      "price_history": [
+        {
+          "date": "2026-12-04T15:37:37.133909+00:00",
+          "price": 37
+        }
+      ],
+      "from_search": "Wallapop T-Roc <33000€"
+    },
+    "1fe3b7678f3aa89c": {
+      "id": "1fe3b7678f3aa89c",
+      "url": "https://es.wallapop.com/item/soporte-izquierdo-o-derecho-paragolpes-delantero-para-volkswagen-t-roc-2017-1330493516",
+      "label": "[Búsqueda: Wallapop T-Roc <33000€]",
+      "site": "apify_wallapop",
+      "title": "Soporte IZQUIERDO O DERECHO Paragolpes Delantero para Volkswagen T-ROC 2017",
+      "first_seen": "2026-12-04T15:37:37.133921+00:00",
+      "last_checked": "2026-12-04T15:37:37.133921+00:00",
+      "status": "active",
+      "current_price": 24,
+      "price_history": [
+        {
+          "date": "2026-12-04T15:37:37.133921+00:00",
+          "price": 24
+        }
+      ],
+      "from_search": "Wallapop T-Roc <33000€"
+    },
+    "540230bae82a6789": {
+      "id": "540230bae82a6789",
+      "url": "https://es.wallapop.com/item/consola-central-volkswagen-t-roc-2ga711456d-2022-1330725575",
+      "label": "[Búsqueda: Wallapop T-Roc <33000€]",
+      "site": "apify_wallapop",
+      "title": "Consola central Volkswagen T-Roc 2GA711456D (2022)",
+      "first_seen": "2026-12-04T15:37:37.133933+00:00",
+      "last_checked": "2026-12-04T15:37:37.133933+00:00",
+      "status": "active",
+      "current_price": 21.58,
+      "price_history": [
+        {
+          "date": "2026-12-04T15:37:37.133933+00:00",
+          "price": 21.58
+        }
+      ],
+      "from_search": "Wallapop T-Roc <33000€"
+    },
+    "f451d3e3bcf37c77": {
+      "id": "f451d3e3bcf37c77",
+      "url": "https://es.wallapop.com/item/tapa-motor-04l103925-volkswagen-t-roc-a11-159288-1331015545",
+      "label": "[Búsqueda: Wallapop T-Roc <33000€]",
+      "site": "apify_wallapop",
+      "title": "Tapa motor 04l103925 volkswagen t-roc (a11, 159288",
+      "first_seen": "2026-12-04T15:37:37.133939+00:00",
+      "last_checked": "2026-12-04T15:37:37.133939+00:00",
+      "status": "active",
+      "current_price": 112.46,
+      "price_history": [
+        {
+          "date": "2026-12-04T15:37:37.133939+00:00",
+          "price": 112.46
+        }
+      ],
+      "from_search": "Wallapop T-Roc <33000€"
+    },
+    "f1b268b377e2f090": {
+      "id": "f1b268b377e2f090",
+      "url": "https://es.wallapop.com/item/2q0980653d-camara-volkswagen-t-roc-a11-57305-1330319085",
+      "label": "[Búsqueda: Wallapop T-Roc <33000€]",
+      "site": "apify_wallapop",
+      "title": "2q0980653d cámara volkswagen t-roc (a11) 57305",
+      "first_seen": "2026-12-04T15:37:37.133946+00:00",
+      "last_checked": "2026-12-04T15:37:37.133946+00:00",
+      "status": "active",
+      "current_price": 109.61,
+      "price_history": [
+        {
+          "date": "2026-12-04T15:37:37.133946+00:00",
+          "price": 109.61
+        }
+      ],
+      "from_search": "Wallapop T-Roc <33000€"
+    },
+    "c9216c636ba9b318": {
+      "id": "c9216c636ba9b318",
+      "url": "https://es.wallapop.com/item/soporte-izquierdo-o-derecho-paragolpes-trasero-para-volkswagen-t-roc-2017-1330493530",
+      "label": "[Búsqueda: Wallapop T-Roc <33000€]",
+      "site": "apify_wallapop",
+      "title": "Soporte IZQUIERDO O DERECHO Paragolpes Trasero para Volkswagen T-ROC 2017",
+      "first_seen": "2026-12-04T15:37:37.133958+00:00",
+      "last_checked": "2026-12-04T15:37:37.133958+00:00",
+      "status": "active",
+      "current_price": 28,
+      "price_history": [
+        {
+          "date": "2026-12-04T15:37:37.133958+00:00",
+          "price": 28
+        }
+      ],
+      "from_search": "Wallapop T-Roc <33000€"
+    },
+    "31939feb5c491d1c": {
+      "id": "31939feb5c491d1c",
+      "url": "https://es.wallapop.com/item/cristal-retrovisor-izquierdo-termico-asferico-con-angulo-muerto-para-volkswagen-t-roc-2017-1330493367",
+      "label": "[Búsqueda: Wallapop T-Roc <33000€]",
+      "site": "apify_wallapop",
+      "title": "Cristal Retrovisor Izquierdo, Termico Asferico, Con Angulo Muerto para Volkswagen T-ROC 2017",
+      "first_seen": "2026-12-04T15:37:37.133965+00:00",
+      "last_checked": "2026-12-04T15:37:37.133965+00:00",
+      "status": "active",
+      "current_price": 48,
+      "price_history": [
+        {
+          "date": "2026-12-04T15:37:37.133965+00:00",
+          "price": 48
+        }
+      ],
+      "from_search": "Wallapop T-Roc <33000€"
+    },
+    "d014262961a9e140": {
+      "id": "d014262961a9e140",
+      "url": "https://es.wallapop.com/item/5q1953569-anillo-airbag-volkswagen-t-roc-531893-1330352380",
+      "label": "[Búsqueda: Wallapop T-Roc <33000€]",
+      "site": "apify_wallapop",
+      "title": "5q1953569 anillo airbag volkswagen t-roc 531893",
+      "first_seen": "2026-12-04T15:37:37.133972+00:00",
+      "last_checked": "2026-12-04T15:37:37.133972+00:00",
+      "status": "active",
+      "current_price": 73.68,
+      "price_history": [
+        {
+          "date": "2026-12-04T15:37:37.133972+00:00",
+          "price": 73.68
+        }
+      ],
+      "from_search": "Wallapop T-Roc <33000€"
+    },
+    "ba8af8c3b62439c9": {
+      "id": "ba8af8c3b62439c9",
+      "url": "https://es.wallapop.com/item/2ga607248-2ga807651-refuerzo-volkswagen-t-roc-1330971229",
+      "label": "[Búsqueda: Wallapop T-Roc <33000€]",
+      "site": "apify_wallapop",
+      "title": "2ga607248 2ga807651 refuerzo volkswagen t-roc",
+      "first_seen": "2026-12-04T15:37:37.133979+00:00",
+      "last_checked": "2026-12-04T15:37:37.133979+00:00",
+      "status": "active",
+      "current_price": 201.56,
+      "price_history": [
+        {
+          "date": "2026-12-04T15:37:37.133979+00:00",
+          "price": 201.56
+        }
+      ],
+      "from_search": "Wallapop T-Roc <33000€"
+    },
+    "c3309ded85d95e62": {
+      "id": "c3309ded85d95e62",
+      "url": "https://es.wallapop.com/item/cristal-retrovisor-derecho-termico-convexo-pin-2-8mm-para-volkswagen-t-roc-2022-1330493611",
+      "label": "[Búsqueda: Wallapop T-Roc <33000€]",
+      "site": "apify_wallapop",
+      "title": "Cristal Retrovisor Derecho Termico Convexo (Pin 2.8Mm) para Volkswagen T-ROC 2022",
+      "first_seen": "2026-12-04T15:37:37.133985+00:00",
+      "last_checked": "2026-12-04T15:37:37.133985+00:00",
+      "status": "active",
+      "current_price": 37,
+      "price_history": [
+        {
+          "date": "2026-12-04T15:37:37.133985+00:00",
+          "price": 37
+        }
+      ],
+      "from_search": "Wallapop T-Roc <33000€"
+    },
+    "70d5763bbabda2fa": {
+      "id": "70d5763bbabda2fa",
+      "url": "https://es.wallapop.com/item/vw-t-roc-2024-37-000-km-pequeno-golpe-lateral-1331091303",
+      "label": "[Búsqueda: Wallapop T-Roc <33000€]",
+      "site": "apify_wallapop",
+      "title": "VW T-Roc 2024 · 37.000 km · Pequeño golpe lateral",
+      "first_seen": "2026-12-04T15:37:37.133992+00:00",
+      "last_checked": "2026-12-04T15:37:37.133992+00:00",
+      "status": "active",
+      "current_price": 11499,
+      "price_history": [
+        {
+          "date": "2026-12-04T15:37:37.133992+00:00",
+          "price": 11499
+        }
+      ],
+      "from_search": "Wallapop T-Roc <33000€"
+    },
+    "2f25e585ebfccdca": {
+      "id": "2f25e585ebfccdca",
+      "url": "https://es.wallapop.com/item/aletin-2ga854819-volkswagen-t-roc-dark-1-16v-15326-1330526721",
+      "label": "[Búsqueda: Wallapop T-Roc <33000€]",
+      "site": "apify_wallapop",
+      "title": "Aletín 2ga854819 volkswagen t-roc dark 1 16v 15326",
+      "first_seen": "2026-12-04T15:37:37.133998+00:00",
+      "last_checked": "2026-12-04T15:37:37.133998+00:00",
+      "status": "active",
+      "current_price": 69.56,
+      "price_history": [
+        {
+          "date": "2026-12-04T15:37:37.133998+00:00",
+          "price": 69.56
+        }
+      ],
+      "from_search": "Wallapop T-Roc <33000€"
+    },
+    "3a73ee8c1efba237": {
+      "id": "3a73ee8c1efba237",
+      "url": "https://es.wallapop.com/item/paragolpes-delantero-superior-imprimado-para-volkswagen-t-roc-2017-1330493402",
+      "label": "[Búsqueda: Wallapop T-Roc <33000€]",
+      "site": "apify_wallapop",
+      "title": "Paragolpes Delantero Superior Imprimado para Volkswagen T-ROC 2017",
+      "first_seen": "2026-12-04T15:37:37.134005+00:00",
+      "last_checked": "2026-12-04T15:37:37.134005+00:00",
+      "status": "active",
+      "current_price": 97,
+      "price_history": [
+        {
+          "date": "2026-12-04T15:37:37.134005+00:00",
+          "price": 97
+        }
+      ],
+      "from_search": "Wallapop T-Roc <33000€"
+    },
+    "6485b6a790f5b6c6": {
+      "id": "6485b6a790f5b6c6",
+      "url": "https://es.wallapop.com/item/volkswagen-2ga839462g-elevalunas-t-roc-2885081-1330680875",
+      "label": "[Búsqueda: Wallapop T-Roc <33000€]",
+      "site": "apify_wallapop",
+      "title": "Volkswagen 2ga839462g elevalunas t-roc 2885081",
+      "first_seen": "2026-12-04T15:37:37.134011+00:00",
+      "last_checked": "2026-12-04T15:37:37.134011+00:00",
+      "status": "active",
+      "current_price": 76.16,
+      "price_history": [
+        {
+          "date": "2026-12-04T15:37:37.134011+00:00",
+          "price": 76.16
+        }
+      ],
+      "from_search": "Wallapop T-Roc <33000€"
+    },
+    "749df384c96f2c88": {
+      "id": "749df384c96f2c88",
+      "url": "https://es.wallapop.com/item/cristal-retrovisor-derecho-termico-convexo-con-angulo-muerto-para-volkswagen-t-roc-2017-1330493354",
+      "label": "[Búsqueda: Wallapop T-Roc <33000€]",
+      "site": "apify_wallapop",
+      "title": "Cristal Retrovisor Derecho Termico, Convexo, Con Angulo Muerto para Volkswagen T-ROC 2017",
+      "first_seen": "2026-12-04T15:37:37.134023+00:00",
+      "last_checked": "2026-12-04T15:37:37.134023+00:00",
+      "status": "active",
+      "current_price": 48,
+      "price_history": [
+        {
+          "date": "2026-12-04T15:37:37.134023+00:00",
+          "price": 48
+        }
+      ],
+      "from_search": "Wallapop T-Roc <33000€"
+    },
+    "cdc1f1a11977d5e4": {
+      "id": "cdc1f1a11977d5e4",
+      "url": "https://es.wallapop.com/item/moldura-paragolpes-delantero-cromado-para-volkswagen-t-roc-2017-1330493449",
+      "label": "[Búsqueda: Wallapop T-Roc <33000€]",
+      "site": "apify_wallapop",
+      "title": "Moldura Paragolpes Delantero (Cromado) para Volkswagen T-ROC 2017",
+      "first_seen": "2026-12-04T15:37:37.134030+00:00",
+      "last_checked": "2026-12-04T15:37:37.134030+00:00",
+      "status": "active",
+      "current_price": 57,
+      "price_history": [
+        {
+          "date": "2026-12-04T15:37:37.134030+00:00",
+          "price": 57
+        }
+      ],
+      "from_search": "Wallapop T-Roc <33000€"
     }
   },
   "new_this_run": [
     {
-      "id": "b1cca758f5b5f44f",
-      "url": "https://www.coches.net/volkswagen-t-roc-troc-10-tsi-81kw-110cv-5p-gasolina-2023-en-navarra-71939587-covo.aspx",
-      "title": "VOLKSWAGEN T-Roc TRoc 1.0 TSI",
-      "price": 20690,
-      "site": "apify_coches_net",
-      "search_label": "VW T-Roc 2022-2026, 5000-33000€",
-      "date": "2026-12-02T03:52:52.171722+00:00"
-    },
-    {
-      "id": "7a1bbc812fa3aa8f",
-      "url": "https://www.coches.net/volkswagen-t-roc-advance-10-tsi-81kw-110cv-5p-gasolina-2022-en-barcelona-72067075-covo.aspx",
-      "title": "VOLKSWAGEN T-Roc Advance 1.0 TSI",
-      "price": 19990,
-      "site": "apify_coches_net",
-      "search_label": "VW T-Roc 2022-2026, 5000-33000€",
-      "date": "2026-12-02T03:52:52.171732+00:00"
-    },
-    {
-      "id": "5438e93aac2f4310",
-      "url": "https://www.coches.net/volkswagen-t-roc-mas-15-tsi-110kw-150cv-dsg-5p-gasolina-2026-en-albacete-71945402-covo.aspx",
+      "id": "92a08d5a336aec57",
+      "url": "https://www.coches.net/volkswagen-t-roc-mas-15-tsi-110kw-150cv-dsg-5p-gasolina-2024-en-barcelona-72098241-covo.aspx",
       "title": "VOLKSWAGEN T-Roc Mas 1.5 TSI DSG",
-      "price": 23900,
+      "price": 26400,
       "site": "apify_coches_net",
       "search_label": "VW T-Roc 2022-2026, 5000-33000€",
-      "date": "2026-12-02T03:52:52.171746+00:00"
+      "date": "2026-12-04T15:37:05.883076+00:00"
     },
     {
-      "id": "8d4a20a28402c47e",
-      "url": "https://www.coches.net/volkswagen-t-roc-rline-15-tsi-110kw-150cv-dsg-5p-gasolina-2023-en-castellon-72078703-covo.aspx",
-      "title": "VOLKSWAGEN T-Roc RLine 1.5 TSI DSG",
-      "price": 23900,
+      "id": "948735599d8d3abf",
+      "url": "https://www.coches.net/volkswagen-t-roc-life-10-tsi-81kw-110cv-5p-gasolina-2024-en-las-palmas-71963146-covo.aspx",
+      "title": "VOLKSWAGEN T-Roc Life 1.0 TSI",
+      "price": 16990,
       "site": "apify_coches_net",
       "search_label": "VW T-Roc 2022-2026, 5000-33000€",
-      "date": "2026-12-02T03:52:52.171774+00:00"
+      "date": "2026-12-04T15:37:05.883089+00:00"
     },
     {
-      "id": "c74f333626060901",
-      "url": "https://www.coches.net/volkswagen-t-roc-rline-15-tsi-110kw-150cv-dsg-5p-gasolina-2023-en-malaga-72066029-covo.aspx",
-      "title": "VOLKSWAGEN T-Roc RLine 1.5 TSI DSG",
+      "id": "484926bbe6df7560",
+      "url": "https://www.coches.net/volkswagen-t-roc-mas-10-tsi-85kw-115cv-5p-gasolina-2024-en-huesca-71655350-covo.aspx",
+      "title": "VOLKSWAGEN T-Roc Mas 1.0 TSI",
+      "price": 18790,
+      "site": "apify_coches_net",
+      "search_label": "VW T-Roc 2022-2026, 5000-33000€",
+      "date": "2026-12-04T15:37:05.883097+00:00"
+    },
+    {
+      "id": "4b69348625ccf8dc",
+      "url": "https://www.coches.net/volkswagen-t-roc-life-10-tsi-81kw-110cv-5p-gasolina-2022-en-sevilla-71841593-covo.aspx",
+      "title": "VOLKSWAGEN T-Roc Life 1.0 TSI",
+      "price": 19900,
+      "site": "apify_coches_net",
+      "search_label": "VW T-Roc 2022-2026, 5000-33000€",
+      "date": "2026-12-04T15:37:05.883104+00:00"
+    },
+    {
+      "id": "db6b52b64dc9d543",
+      "url": "https://www.coches.net/volkswagen-t-roc-cabrio-rline-15-tsi-110kw-150cv-2p-gasolina-2024-en-malaga-71785159-covo.aspx",
+      "title": "VOLKSWAGEN T-Roc Cabrio RLine 1.5 TSI",
+      "price": 27999,
+      "site": "apify_coches_net",
+      "search_label": "VW T-Roc 2022-2026, 5000-33000€",
+      "date": "2026-12-04T15:37:05.883111+00:00"
+    },
+    {
+      "id": "3b90df8cd7484d49",
+      "url": "https://www.coches.net/volkswagen-t-roc-troc-10-tsi-81kw-110cv-5p-gasolina-2024-en-malaga-72124677-covo.aspx",
+      "title": "VOLKSWAGEN T-Roc TRoc 1.0 TSI",
+      "price": 18890,
+      "site": "apify_coches_net",
+      "search_label": "VW T-Roc 2022-2026, 5000-33000€",
+      "date": "2026-12-04T15:37:05.883126+00:00"
+    },
+    {
+      "id": "1f8742719751fe43",
+      "url": "https://www.coches.net/volkswagen-t-roc-rline-20-tsi-140kw-190cv-4-mot-dsg-5p-gasolina-2022-en-barcelona-72061671-covo.aspx",
+      "title": "VOLKSWAGEN T-Roc RLine 2.0 TSI 4 Mot DSG",
+      "price": 30750,
+      "site": "apify_coches_net",
+      "search_label": "VW T-Roc 2022-2026, 5000-33000€",
+      "date": "2026-12-04T15:37:05.883148+00:00"
+    },
+    {
+      "id": "d22c108d38d5fcd2",
+      "url": "https://www.coches.net/volkswagen-t-roc-troc-10-tsi-81kw-110cv-5p-gasolina-2024-en-malaga-72124679-covo.aspx",
+      "title": "VOLKSWAGEN T-Roc TRoc 1.0 TSI",
+      "price": 18890,
+      "site": "apify_coches_net",
+      "search_label": "VW T-Roc 2022-2026, 5000-33000€",
+      "date": "2026-12-04T15:37:05.883155+00:00"
+    },
+    {
+      "id": "0d348afa8a1c002f",
+      "url": "https://www.coches.net/volkswagen-t-roc-rline-10-tsi-85kw-115cv-5p-gasolina-2025-en-cantabria-62524601-covo.aspx",
+      "title": "VOLKSWAGEN T-Roc RLine 1.0 TSI",
+      "price": 26450,
+      "site": "apify_coches_net",
+      "search_label": "VW T-Roc 2022-2026, 5000-33000€",
+      "date": "2026-12-04T15:37:05.883190+00:00"
+    },
+    {
+      "id": "2ba4046c01367fa4",
+      "url": "https://www.coches.net/volkswagen-t-roc-dark-line-15-tsi-110kw-150cv-dsg-5p-gasolina-2026-en-a-coruna-72010995-covo.aspx",
+      "title": "VOLKSWAGEN T-Roc Dark Line 1.5 TSI DSG",
+      "price": 25900,
+      "site": "apify_coches_net",
+      "search_label": "VW T-Roc 2022-2026, 5000-33000€",
+      "date": "2026-12-04T15:37:05.883291+00:00"
+    },
+    {
+      "id": "4a22b48dc8991fc0",
+      "url": "https://www.coches.net/volkswagen-t-roc-cabrio-rline-15-tsi-110kw-150cv-2p-gasolina-2024-en-granada-71873903-covo.aspx",
+      "title": "VOLKSWAGEN T-Roc Cabrio RLine 1.5 TSI",
+      "price": 27999,
+      "site": "apify_coches_net",
+      "search_label": "VW T-Roc 2022-2026, 5000-33000€",
+      "date": "2026-12-04T15:37:05.883324+00:00"
+    },
+    {
+      "id": "c3b6abe4eea6614b",
+      "url": "https://www.coches.net/volkswagen-t-roc-life-10-tsi-81kw-110cv-5p-gasolina-2022-en-valencia-72131176-covo.aspx",
+      "title": "VOLKSWAGEN T-Roc Life 1.0 TSI",
+      "price": 16490,
+      "site": "apify_coches_net",
+      "search_label": "VW T-Roc 2022-2026, 5000-33000€",
+      "date": "2026-12-04T15:37:05.883333+00:00"
+    },
+    {
+      "id": "0c74fd41caefe846",
+      "url": "https://www.coches.net/volkswagen-t-roc-life-10-tsi-81kw-110cv-5p-gasolina-2023-en-barcelona-72138340-covo.aspx",
+      "title": "VOLKSWAGEN T-Roc Life 1.0 TSI",
+      "price": 18700,
+      "site": "apify_coches_net",
+      "search_label": "VW T-Roc 2022-2026, 5000-33000€",
+      "date": "2026-12-04T15:37:05.883371+00:00"
+    },
+    {
+      "id": "f47ff787479102c2",
+      "url": "https://www.coches.net/volkswagen-t-roc-advance-10-tsi-81kw-110cv-5p-gasolina-2022-en-asturias-72135919-covo.aspx",
+      "title": "VOLKSWAGEN T-Roc Advance 1.0 TSI",
+      "price": 16990,
+      "site": "apify_coches_net",
+      "search_label": "VW T-Roc 2022-2026, 5000-33000€",
+      "date": "2026-12-04T15:37:05.883387+00:00"
+    },
+    {
+      "id": "6b3db00215aadb61",
+      "url": "https://www.coches.net/volkswagen-t-roc-life-15-tsi-110kw-150cv-dsg-5p-gasolina-2023-en-madrid-72139492-covo.aspx",
+      "title": "VOLKSWAGEN T-Roc Life 1.5 TSI DSG",
       "price": 22900,
       "site": "apify_coches_net",
       "search_label": "VW T-Roc 2022-2026, 5000-33000€",
-      "date": "2026-12-02T03:52:52.171806+00:00"
+      "date": "2026-12-04T15:37:05.883399+00:00"
     },
     {
-      "id": "24c00add73e4d944",
-      "url": "https://www.coches.net/volkswagen-t-roc-life-10-tsi-85kw-115cv-5p-gasolina-2025-en-madrid-72073294-covo.aspx",
-      "title": "VOLKSWAGEN T-Roc Life 1.0 TSI",
-      "price": 19300,
-      "site": "apify_coches_net",
-      "search_label": "VW T-Roc 2022-2026, 5000-33000€",
-      "date": "2026-12-02T03:52:52.171812+00:00"
-    },
-    {
-      "id": "ea131914f30bc4d1",
-      "url": "https://www.coches.net/volkswagen-t-roc-edition-10-tsi-81kw-110cv-5p-gasolina-2022-en-malaga-72047127-covo.aspx",
-      "title": "VOLKSWAGEN T-Roc Edition 1.0 TSI",
-      "price": 20800,
-      "site": "apify_coches_net",
-      "search_label": "VW T-Roc 2022-2026, 5000-33000€",
-      "date": "2026-12-02T03:52:52.171827+00:00"
-    },
-    {
-      "id": "0709f4311eddb07c",
-      "url": "https://www.coches.net/volkswagen-t-roc-life-10-tsi-81kw-110cv-5p-gasolina-2022-en-valencia-72054741-covo.aspx",
-      "title": "VOLKSWAGEN T-Roc Life 1.0 TSI",
-      "price": 18490,
-      "site": "apify_coches_net",
-      "search_label": "VW T-Roc 2022-2026, 5000-33000€",
-      "date": "2026-12-02T03:52:52.171904+00:00"
-    },
-    {
-      "id": "0dd4266e7a82ee60",
-      "url": "https://www.coches.net/volkswagen-t-roc-mas-15-tsi-110kw-150cv-dsg-5p-gasolina-2025-en-cantabria-72005414-covo.aspx",
-      "title": "VOLKSWAGEN T-Roc Mas 1.5 TSI DSG",
-      "price": 26950,
-      "site": "apify_coches_net",
-      "search_label": "VW T-Roc 2022-2026, 5000-33000€",
-      "date": "2026-12-02T03:52:52.171914+00:00"
-    },
-    {
-      "id": "939faa4d92927220",
-      "url": "https://www.coches.net/volkswagen-t-roc-advance-style-15-tsi-110kw-dsg-5p-gasolina-2022-en-madrid-72113084-covo.aspx",
-      "title": "VOLKSWAGEN T-Roc Advance Style 1.5 TSI DSG",
-      "price": 19990,
-      "site": "apify_coches_net",
-      "search_label": "VW T-Roc 2022-2026, 5000-33000€",
-      "date": "2026-12-02T03:52:52.171950+00:00"
-    },
-    {
-      "id": "3e3fa9d94fdd14e5",
-      "url": "https://www.coches.net/volkswagen-t-roc-advance-rline-15-tsi-110kw-150cv-dsg-5p-gasolina-2022-en-barcelona-72112513-covo.aspx",
-      "title": "VOLKSWAGEN T-Roc Advance RLine 1.5 TSI DSG",
-      "price": 19890,
-      "site": "apify_coches_net",
-      "search_label": "VW T-Roc 2022-2026, 5000-33000€",
-      "date": "2026-12-02T03:52:52.171958+00:00"
-    },
-    {
-      "id": "6e78bf89005f8c13",
-      "url": "https://www.coches.net/volkswagen-t-roc-life-15-tsi-110kw-150cv-dsg-5p-gasolina-2022-en-madrid-72115101-covo.aspx",
-      "title": "VOLKSWAGEN T-Roc Life 1.5 TSI DSG",
-      "price": 23490,
-      "site": "apify_coches_net",
-      "search_label": "VW T-Roc 2022-2026, 5000-33000€",
-      "date": "2026-12-02T03:52:52.171964+00:00"
-    },
-    {
-      "id": "72409248070e9332",
-      "url": "https://www.coches.net/volkswagen-t-roc-life-15-tsi-110kw-150cv-dsg-5p-gasolina-2023-en-barcelona-72113386-covo.aspx",
-      "title": "VOLKSWAGEN T-Roc Life 1.5 TSI DSG",
-      "price": 23900,
-      "site": "apify_coches_net",
-      "search_label": "VW T-Roc 2022-2026, 5000-33000€",
-      "date": "2026-12-02T03:52:52.171968+00:00"
-    },
-    {
-      "id": "459ecea9defe21a2",
-      "url": "https://www.coches.net/volkswagen-t-roc-cabrio-rline-15-tsi-110kw-150cv-2p-gasolina-2022-en-granada-72113118-covo.aspx",
-      "title": "VOLKSWAGEN T-Roc Cabrio RLine 1.5 TSI",
-      "price": 24990,
-      "site": "apify_coches_net",
-      "search_label": "VW T-Roc 2022-2026, 5000-33000€",
-      "date": "2026-12-02T03:52:52.171973+00:00"
-    },
-    {
-      "id": "46c915a1deab0963",
-      "url": "https://es.wallapop.com/item/traspaso-renting-volkswagen-t-roc-1330207343",
-      "title": "Traspaso Renting Volkswagen T-Roc",
-      "price": 370,
+      "id": "d55eb43f22bbc4ba",
+      "url": "https://es.wallapop.com/item/volkswagen-t-roc-2024-1331013059",
+      "title": "Volkswagen T-Roc 2024",
+      "price": 1,
       "site": "apify_wallapop",
       "search_label": "Wallapop T-Roc <33000€",
-      "date": "2026-12-02T03:53:13.715451+00:00"
+      "date": "2026-12-04T15:37:37.133715+00:00"
     },
     {
-      "id": "5b8b5cee7916fa9f",
-      "url": "https://es.wallapop.com/item/volkswagen-t-roc-2022-1330215439",
-      "title": "Volkswagen T-Roc 2022",
-      "price": 4900,
+      "id": "344cc27091be2ed9",
+      "url": "https://es.wallapop.com/item/muelles-originales-vw-t-roc-r-line-1331208388",
+      "title": "Muelles Originales VW T-Roc R-Line",
+      "price": 90,
       "site": "apify_wallapop",
       "search_label": "Wallapop T-Roc <33000€",
-      "date": "2026-12-02T03:53:13.715458+00:00"
+      "date": "2026-12-04T15:37:37.133726+00:00"
     },
     {
-      "id": "98611f2946600a80",
-      "url": "https://es.wallapop.com/item/volkswagen-t-roc-advance-2-0-tdi-110kw-150cv-dsg-1330159067",
-      "title": "Volkswagen T-Roc Advance 2.0 TDI 110kW (150CV) DSG",
-      "price": 17500,
-      "site": "apify_wallapop",
-      "search_label": "Wallapop T-Roc <33000€",
-      "date": "2026-12-02T03:53:13.715469+00:00"
-    },
-    {
-      "id": "8e81e8adbb8dd419",
-      "url": "https://es.wallapop.com/item/volkswagen-t-roc-2020-1330191247",
+      "id": "ccb2b457d45d7a7f",
+      "url": "https://es.wallapop.com/item/volkswagen-t-roc-2020-1331020705",
       "title": "Volkswagen T-Roc 2020",
-      "price": 6690,
+      "price": 10900,
       "site": "apify_wallapop",
       "search_label": "Wallapop T-Roc <33000€",
-      "date": "2026-12-02T03:53:13.715479+00:00"
+      "date": "2026-12-04T15:37:37.133741+00:00"
     },
     {
-      "id": "b675820dfc13be40",
-      "url": "https://es.wallapop.com/item/llantas-volkswagen-t-roc-17-pulgadas-1329422748",
-      "title": "Llantas Volkswagen T-Roc 17 pulgadas",
-      "price": 485,
+      "id": "d92cadeea39169a9",
+      "url": "https://es.wallapop.com/item/faro-led-volkswagen-t-roc-1330874001",
+      "title": "Faro derecho Volkswagen T-Roc 2019",
+      "price": 500,
       "site": "apify_wallapop",
       "search_label": "Wallapop T-Roc <33000€",
-      "date": "2026-12-02T03:53:13.715484+00:00"
+      "date": "2026-12-04T15:37:37.133765+00:00"
     },
     {
-      "id": "93b31b1efd779e20",
-      "url": "https://es.wallapop.com/item/reposapies-conductor-vw-golf-7-1255562905",
-      "title": "Reposapiés conductor VW T-ROC",
-      "price": 15,
+      "id": "984ce25b7315c977",
+      "url": "https://es.wallapop.com/item/modulo-electronico-faro-vw-t-roc-2ga941479-1331091487",
+      "title": "Módulo electrónico faro VW T-Roc 2GA941479",
+      "price": 70,
       "site": "apify_wallapop",
       "search_label": "Wallapop T-Roc <33000€",
-      "date": "2026-12-02T03:53:13.715493+00:00"
+      "date": "2026-12-04T15:37:37.133773+00:00"
     },
     {
-      "id": "05f7af096adb721f",
-      "url": "https://es.wallapop.com/item/volkswagen-t-roc-advance-style-1-6-tdi-85-kw-115-cv-1330310632",
-      "title": "Volkswagen T-Roc Advance Style 1.6 TDI 85 kW (115 CV)",
-      "price": 19999,
+      "id": "6b84165b1087796d",
+      "url": "https://es.wallapop.com/item/derivabrisas-traseros-para-volkswagen-t-roc-1331220674",
+      "title": "DERIVABRISAS TRASEROS PARA VOLKSWAGEN T-ROC",
+      "price": 35,
       "site": "apify_wallapop",
       "search_label": "Wallapop T-Roc <33000€",
-      "date": "2026-12-02T03:53:13.715499+00:00"
+      "date": "2026-12-04T15:37:37.133780+00:00"
     },
     {
-      "id": "c0a5c5197b46d1a6",
-      "url": "https://es.wallapop.com/item/interruptor-volkswagen-106243-5g09414431be-t-roc-1329856575",
-      "title": "Interruptor volkswagen 106243 5g09414431be t-roc *",
-      "price": 26.62,
+      "id": "d63b074232c228d9",
+      "url": "https://es.wallapop.com/item/tapa-remolque-parachoques-delantero-imprimado-para-volkswagen-t-roc-2017-1330493539",
+      "title": "Tapa Remolque Parachoques Delantero Imprimado para Volkswagen T-ROC 2017",
+      "price": 20,
       "site": "apify_wallapop",
       "search_label": "Wallapop T-Roc <33000€",
-      "date": "2026-12-02T03:53:13.715504+00:00"
+      "date": "2026-12-04T15:37:37.133792+00:00"
     },
     {
-      "id": "b451335b9096eb26",
-      "url": "https://es.wallapop.com/item/faro-led-para-volkswagen-t-roc-1329955545",
-      "title": "Faro LED para Volkswagen T-Roc",
-      "price": 175,
+      "id": "064cbd3694c0d632",
+      "url": "https://es.wallapop.com/item/159282-pase-de-2ga810972-volkswagen-t-roc-a11-d11-1331015828",
+      "title": "159282 pase de 2ga810972 volkswagen t-roc a11 d11",
+      "price": 39.86,
       "site": "apify_wallapop",
       "search_label": "Wallapop T-Roc <33000€",
-      "date": "2026-12-02T03:53:13.715519+00:00"
+      "date": "2026-12-04T15:37:37.133798+00:00"
     },
     {
-      "id": "71ac882bd01848cc",
-      "url": "https://es.wallapop.com/item/interruptor-volkswagen-5g09414431be-t-roc-106244-1329878064",
-      "title": "Interruptor volkswagen 5g09414431be t-roc * 106244",
-      "price": 26.62,
+      "id": "77ac7fb8ac0ec901",
+      "url": "https://es.wallapop.com/item/retrovisor-completo-derecho-para-volkswagen-t-roc-1331218156",
+      "title": "RETROVISOR COMPLETO DERECHO PARA VOLKSWAGEN T-ROC",
+      "price": 240,
       "site": "apify_wallapop",
       "search_label": "Wallapop T-Roc <33000€",
-      "date": "2026-12-02T03:53:13.715524+00:00"
+      "date": "2026-12-04T15:37:37.133804+00:00"
     },
     {
-      "id": "b1e5640b69ca5723",
-      "url": "https://es.wallapop.com/item/volkswagen-t-roc-life-1-5-tsi-110-kw-150-cv-dsg-1330153665",
-      "title": "Volkswagen T-Roc ``Más`` 1.5 TSI 110 kW (150 CV) DSG",
-      "price": 23990,
+      "id": "d62438053d766d96",
+      "url": "https://es.wallapop.com/item/retrovisor-completo-izquierdo-para-volkswagen-t-roc-1331218163",
+      "title": "RETROVISOR COMPLETO IZQUIERDO PARA VOLKSWAGEN T-ROC",
+      "price": 240,
       "site": "apify_wallapop",
       "search_label": "Wallapop T-Roc <33000€",
-      "date": "2026-12-02T03:53:13.715539+00:00"
+      "date": "2026-12-04T15:37:37.133811+00:00"
     },
     {
-      "id": "764b05c342da20fd",
-      "url": "https://es.wallapop.com/item/guarnecido-2ga863459-volkswagen-t-roc-104345-1329662435",
-      "title": "Guarnecido 2ga863459 volkswagen t-roc * 104345",
-      "price": 36.3,
+      "id": "6dba8592d5a6f05b",
+      "url": "https://es.wallapop.com/item/volkswagen-alfombra-maletero-t-roc-dark-1-16v-5493-1331036016",
+      "title": "Volkswagen alfombra maletero t-roc dark 1 16v 5493",
+      "price": 47.56,
       "site": "apify_wallapop",
       "search_label": "Wallapop T-Roc <33000€",
-      "date": "2026-12-02T03:53:13.715544+00:00"
+      "date": "2026-12-04T15:37:37.133818+00:00"
     },
     {
-      "id": "cf06d3ea136dea84",
-      "url": "https://es.wallapop.com/item/volkswagen-102393-5tb837016a-cerradura-t-roc-1329575061",
-      "title": "Volkswagen 102393 5tb837016a cerradura t-roc *",
-      "price": 55.66,
+      "id": "a44d077e7d7484c2",
+      "url": "https://es.wallapop.com/item/rejilla-con-moldura-cromada-para-volkswagen-t-roc-2017-1330493391",
+      "title": "Rejilla Con Moldura Cromada para Volkswagen T-ROC 2017",
+      "price": 74,
       "site": "apify_wallapop",
       "search_label": "Wallapop T-Roc <33000€",
-      "date": "2026-12-02T03:53:13.715549+00:00"
+      "date": "2026-12-04T15:37:37.133825+00:00"
     },
     {
-      "id": "446e62676e855778",
-      "url": "https://es.wallapop.com/item/warning-volkswagen-95986-2ga864224-t-roc-1329573459",
-      "title": "Warning volkswagen 95986 2ga864224 t-roc *",
-      "price": 36.3,
+      "id": "3b165dccbadc86a6",
+      "url": "https://es.wallapop.com/item/carcasa-de-retrovisor-izquierdo-o-derecho-imprimado-con-angulo-muerto-para-volkswagen-t-cross-2024-t-roc-2022-y-taigo-1330746323",
+      "title": "Carcasa de retrovisor IZQUIERDO O DERECHO Imprimado Con Angulo Muerto para Volkswagen T-CROSS 2024, T-ROC 2022 y TAIGO",
+      "price": 38,
       "site": "apify_wallapop",
       "search_label": "Wallapop T-Roc <33000€",
-      "date": "2026-12-02T03:53:13.715554+00:00"
+      "date": "2026-12-04T15:37:37.133831+00:00"
     },
     {
-      "id": "e698be930cd50af3",
-      "url": "https://es.wallapop.com/item/volkswagen-t-roc-life-1-5-tsi-110-kw-150-cv-dsg-1330153647",
-      "title": "Volkswagen T-Roc ``Más`` 1.5 TSI 110 kW (150 CV) DSG",
-      "price": 23990,
+      "id": "4f4913b6d7f62cbc",
+      "url": "https://es.wallapop.com/item/159103-rejilla-2ga819703-volkswagen-t-roc-a11-d11-1331020721",
+      "title": "159103 rejilla 2ga819703 volkswagen t-roc a11 d11",
+      "price": 70.11,
       "site": "apify_wallapop",
       "search_label": "Wallapop T-Roc <33000€",
-      "date": "2026-12-02T03:53:13.715560+00:00"
+      "date": "2026-12-04T15:37:37.133837+00:00"
     },
     {
-      "id": "7579c51b62ad3033",
-      "url": "https://es.wallapop.com/item/94067-5q0121407t-deposito-volkswagen-t-roc-1329584695",
-      "title": "94067 5q0121407t depósito volkswagen t-roc *",
-      "price": 26.62,
+      "id": "98716f22fcb2e2d3",
+      "url": "https://es.wallapop.com/item/volkswagen-158931-cerradura-5tb837015e-t-roc-a11-1331033735",
+      "title": "Volkswagen 158931 cerradura 5tb837015e t-roc (a11,",
+      "price": 106.41,
       "site": "apify_wallapop",
       "search_label": "Wallapop T-Roc <33000€",
-      "date": "2026-12-02T03:53:13.715564+00:00"
+      "date": "2026-12-04T15:37:37.133844+00:00"
     },
     {
-      "id": "44e8db055c17348b",
-      "url": "https://es.wallapop.com/item/volkswagen-94039-5q0199855ab-soporte-motor-t-roc-1329603070",
-      "title": "Volkswagen 94039 5q0199855ab soporte motor t-roc *",
-      "price": 26.62,
+      "id": "899558db4ab665ae",
+      "url": "https://es.wallapop.com/item/moldura-aleta-delantera-izquierda-o-derecha-para-volkswagen-t-roc-2017-1330493464",
+      "title": "Moldura Aleta Delantera IZQUIERDA O DERECHA para Volkswagen T-ROC 2017",
+      "price": 50,
       "site": "apify_wallapop",
       "search_label": "Wallapop T-Roc <33000€",
-      "date": "2026-12-02T03:53:13.715570+00:00"
+      "date": "2026-12-04T15:37:37.133862+00:00"
     },
     {
-      "id": "a2788b95be81ff6c",
-      "url": "https://es.wallapop.com/item/104832-2ga955410-brazo-limpia-volkswagen-t-roc-1329579270",
-      "title": "104832 2ga955410 brazo limpia volkswagen t-roc *",
-      "price": 26.62,
+      "id": "dfc32ba2bc688564",
+      "url": "https://es.wallapop.com/item/sonda-lambda-volkswagen-volkswagen-t-roc-2017-0-1330324284",
+      "title": "SONDA LAMBDA VOLKSWAGEN VOLKSWAGEN T-ROC 2017-0",
+      "price": 45.97,
       "site": "apify_wallapop",
       "search_label": "Wallapop T-Roc <33000€",
-      "date": "2026-12-02T03:53:13.715575+00:00"
+      "date": "2026-12-04T15:37:37.133869+00:00"
     },
     {
-      "id": "6057294a0f8c318a",
-      "url": "https://es.wallapop.com/item/99701-maneta-exterior-5n0839885h-volkswagen-t-roc-1329609763",
-      "title": "99701 maneta exterior 5n0839885h volkswagen t-roc",
-      "price": 27.83,
+      "id": "515a763eb4d7f054",
+      "url": "https://es.wallapop.com/item/volkswagen-2886151-elevalunas-2ga837461f-t-roc-1330907429",
+      "title": "Volkswagen 2886151 elevalunas 2ga837461f t-roc",
+      "price": 64.06,
       "site": "apify_wallapop",
       "search_label": "Wallapop T-Roc <33000€",
-      "date": "2026-12-02T03:53:13.715579+00:00"
+      "date": "2026-12-04T15:37:37.133876+00:00"
     },
     {
-      "id": "43a4ad7dfdb78d34",
-      "url": "https://es.wallapop.com/item/95048-5q0199855ab-soporte-motor-volkswagen-t-roc-1329602929",
-      "title": "95048 5q0199855ab soporte motor volkswagen t-roc *",
-      "price": 26.62,
+      "id": "7792bb8920742560",
+      "url": "https://es.wallapop.com/item/cristal-retrovisor-derecho-termico-convexo-para-volkswagen-t-roc-2017-1330493336",
+      "title": "Cristal Retrovisor Derecho Termico, Convexo para Volkswagen T-ROC 2017",
+      "price": 31,
       "site": "apify_wallapop",
       "search_label": "Wallapop T-Roc <33000€",
-      "date": "2026-12-02T03:53:13.715585+00:00"
+      "date": "2026-12-04T15:37:37.133882+00:00"
     },
     {
-      "id": "daa4b60aba5a9e74",
-      "url": "https://es.wallapop.com/item/volkswagen-t-roc-mas-1-5-tsi-110-kw-150-cv-dsg-1330153807",
-      "title": "Volkswagen T-Roc ``Más`` 1.5 TSI 110 kW (150 CV) DSG",
-      "price": 23990,
+      "id": "4e3d2c76c568ebf1",
+      "url": "https://es.wallapop.com/item/tapa-gancho-paragolpes-delantero-imprimado-para-volkswagen-t-roc-2022-1330493720",
+      "title": "Tapa Gancho Paragolpes Delantero Imprimado para Volkswagen T-ROC 2022",
+      "price": 30,
       "site": "apify_wallapop",
       "search_label": "Wallapop T-Roc <33000€",
-      "date": "2026-12-02T03:53:13.715590+00:00"
+      "date": "2026-12-04T15:37:37.133898+00:00"
     },
     {
-      "id": "b416f42c6e930734",
-      "url": "https://es.wallapop.com/item/04l131561-soporte-filtro-volkswagen-t-roc-94053-1329652117",
-      "title": "04l131561 soporte filtro volkswagen t-roc * 94053",
-      "price": 31.46,
+      "id": "aa1b409ce719cff4",
+      "url": "https://es.wallapop.com/item/cristal-retrovisor-izquierdo-termico-asferico-para-volkswagen-t-roc-2017-1330493349",
+      "title": "Cristal Retrovisor Izquierdo, Termico Asferico para Volkswagen T-ROC 2017",
+      "price": 30,
       "site": "apify_wallapop",
       "search_label": "Wallapop T-Roc <33000€",
-      "date": "2026-12-02T03:53:13.715595+00:00"
+      "date": "2026-12-04T15:37:37.133904+00:00"
     },
     {
-      "id": "d4930f9d5df8df92",
-      "url": "https://es.wallapop.com/item/volkswagen-100299-guarnecido-2ga867011-t-roc-1329659621",
-      "title": "Volkswagen 100299 guarnecido 2ga867011 t-roc *",
-      "price": 66.55,
+      "id": "08c62724d4650ccb",
+      "url": "https://es.wallapop.com/item/moldura-izquierda-o-derecha-paragolpes-delantero-cromado-para-volkswagen-t-roc-2017-1330493458",
+      "title": "Moldura IZQUIERDA O DERECHA Paragolpes Delantero (Cromado) para Volkswagen T-ROC 2017",
+      "price": 37,
       "site": "apify_wallapop",
       "search_label": "Wallapop T-Roc <33000€",
-      "date": "2026-12-02T03:53:13.715600+00:00"
+      "date": "2026-12-04T15:37:37.133912+00:00"
     },
     {
-      "id": "cb019831ebb8ea3c",
-      "url": "https://es.wallapop.com/item/volkswagen-t-roc-2-0-tdi-life-1326426410",
-      "title": "Volkswagen T-Roc 2.0 TDI Life",
-      "price": 16699,
+      "id": "1fe3b7678f3aa89c",
+      "url": "https://es.wallapop.com/item/soporte-izquierdo-o-derecho-paragolpes-delantero-para-volkswagen-t-roc-2017-1330493516",
+      "title": "Soporte IZQUIERDO O DERECHO Paragolpes Delantero para Volkswagen T-ROC 2017",
+      "price": 24,
       "site": "apify_wallapop",
       "search_label": "Wallapop T-Roc <33000€",
-      "date": "2026-12-02T03:53:13.715605+00:00"
+      "date": "2026-12-04T15:37:37.133924+00:00"
     },
     {
-      "id": "cc116d94b74e67e9",
-      "url": "https://es.wallapop.com/item/volkswagen-ham_98162-guarnecido-puerta-t-roc-98162-1329660028",
-      "title": "Volkswagen ham_98162 guarnecido puerta t-roc 98162",
-      "price": 66.55,
+      "id": "540230bae82a6789",
+      "url": "https://es.wallapop.com/item/consola-central-volkswagen-t-roc-2ga711456d-2022-1330725575",
+      "title": "Consola central Volkswagen T-Roc 2GA711456D (2022)",
+      "price": 21.58,
       "site": "apify_wallapop",
       "search_label": "Wallapop T-Roc <33000€",
-      "date": "2026-12-02T03:53:13.715610+00:00"
+      "date": "2026-12-04T15:37:37.133935+00:00"
     },
     {
-      "id": "95c199efbadbca54",
-      "url": "https://es.wallapop.com/item/94063-5g0965567-bomba-de-agua-volkswagen-t-roc-1329630972",
-      "title": "94063 5g0965567 bomba de agua volkswagen t-roc",
-      "price": 45.98,
+      "id": "f451d3e3bcf37c77",
+      "url": "https://es.wallapop.com/item/tapa-motor-04l103925-volkswagen-t-roc-a11-159288-1331015545",
+      "title": "Tapa motor 04l103925 volkswagen t-roc (a11, 159288",
+      "price": 112.46,
       "site": "apify_wallapop",
       "search_label": "Wallapop T-Roc <33000€",
-      "date": "2026-12-02T03:53:13.715620+00:00"
+      "date": "2026-12-04T15:37:37.133942+00:00"
     },
     {
-      "id": "028eeea8cfa9ebaf",
-      "url": "https://es.wallapop.com/item/antena-volkswagen-94044-5q0035507-t-roc-1329614355",
-      "title": "Antena volkswagen 94044 5q0035507 t-roc *",
-      "price": 66.55,
+      "id": "f1b268b377e2f090",
+      "url": "https://es.wallapop.com/item/2q0980653d-camara-volkswagen-t-roc-a11-57305-1330319085",
+      "title": "2q0980653d cámara volkswagen t-roc (a11) 57305",
+      "price": 109.61,
       "site": "apify_wallapop",
       "search_label": "Wallapop T-Roc <33000€",
-      "date": "2026-12-02T03:53:13.715630+00:00"
+      "date": "2026-12-04T15:37:37.133948+00:00"
     },
     {
-      "id": "56630ab94eb61527",
-      "url": "https://es.wallapop.com/item/tubo-volkswagen-04l145770h-t-roc-96438-1329587469",
-      "title": "Tubo volkswagen 04l145770h t-roc * 96438",
-      "price": 55.66,
+      "id": "c9216c636ba9b318",
+      "url": "https://es.wallapop.com/item/soporte-izquierdo-o-derecho-paragolpes-trasero-para-volkswagen-t-roc-2017-1330493530",
+      "title": "Soporte IZQUIERDO O DERECHO Paragolpes Trasero para Volkswagen T-ROC 2017",
+      "price": 28,
       "site": "apify_wallapop",
       "search_label": "Wallapop T-Roc <33000€",
-      "date": "2026-12-02T03:53:13.715640+00:00"
+      "date": "2026-12-04T15:37:37.133961+00:00"
     },
     {
-      "id": "7f1ed2ef52242726",
-      "url": "https://es.wallapop.com/item/volkswagen-97320-guarnecido-2ga867212b-t-roc-1329660409",
-      "title": "Volkswagen 97320 guarnecido 2ga867212b t-roc *",
-      "price": 66.55,
+      "id": "31939feb5c491d1c",
+      "url": "https://es.wallapop.com/item/cristal-retrovisor-izquierdo-termico-asferico-con-angulo-muerto-para-volkswagen-t-roc-2017-1330493367",
+      "title": "Cristal Retrovisor Izquierdo, Termico Asferico, Con Angulo Muerto para Volkswagen T-ROC 2017",
+      "price": 48,
       "site": "apify_wallapop",
       "search_label": "Wallapop T-Roc <33000€",
-      "date": "2026-12-02T03:53:13.715645+00:00"
+      "date": "2026-12-04T15:37:37.133968+00:00"
     },
     {
-      "id": "f0d8af8b25725d24",
-      "url": "https://es.wallapop.com/item/bomba-de-agua-volkswagen-94051-010157801kp-t-roc-1329655983",
-      "title": "Bomba de agua volkswagen 94051 010157801kp t-roc",
-      "price": 45.98,
+      "id": "d014262961a9e140",
+      "url": "https://es.wallapop.com/item/5q1953569-anillo-airbag-volkswagen-t-roc-531893-1330352380",
+      "title": "5q1953569 anillo airbag volkswagen t-roc 531893",
+      "price": 73.68,
       "site": "apify_wallapop",
       "search_label": "Wallapop T-Roc <33000€",
-      "date": "2026-12-02T03:53:13.715650+00:00"
+      "date": "2026-12-04T15:37:37.133975+00:00"
     },
     {
-      "id": "730fbb7ae9145503",
-      "url": "https://es.wallapop.com/item/volkswagen-t-roc-advance-2-0-tdi-110kw-150cv-1329851894",
-      "title": "VOLKSWAGEN T-Roc Advance 2.0 TDI 110kW 150CV",
-      "price": 12490,
+      "id": "ba8af8c3b62439c9",
+      "url": "https://es.wallapop.com/item/2ga607248-2ga807651-refuerzo-volkswagen-t-roc-1330971229",
+      "title": "2ga607248 2ga807651 refuerzo volkswagen t-roc",
+      "price": 201.56,
       "site": "apify_wallapop",
       "search_label": "Wallapop T-Roc <33000€",
-      "date": "2026-12-02T03:53:13.715656+00:00"
+      "date": "2026-12-04T15:37:37.133982+00:00"
     },
     {
-      "id": "93e9dac6b6d31bdf",
-      "url": "https://es.wallapop.com/item/polea-ciguenal-volkswagen-04l105243-t-roc-94072-1329602762",
-      "title": "Polea cigueñal volkswagen 04l105243 t-roc * 94072",
-      "price": 45.98,
+      "id": "c3309ded85d95e62",
+      "url": "https://es.wallapop.com/item/cristal-retrovisor-derecho-termico-convexo-pin-2-8mm-para-volkswagen-t-roc-2022-1330493611",
+      "title": "Cristal Retrovisor Derecho Termico Convexo (Pin 2.8Mm) para Volkswagen T-ROC 2022",
+      "price": 37,
       "site": "apify_wallapop",
       "search_label": "Wallapop T-Roc <33000€",
-      "date": "2026-12-02T03:53:13.715660+00:00"
+      "date": "2026-12-04T15:37:37.133988+00:00"
     },
     {
-      "id": "075b7542cbf6f61d",
-      "url": "https://es.wallapop.com/item/guarnecido-volkswagen-2ga867211d-t-roc-102329-1329660764",
-      "title": "Guarnecido volkswagen 2ga867211d t-roc * 102329",
-      "price": 66.55,
+      "id": "70d5763bbabda2fa",
+      "url": "https://es.wallapop.com/item/vw-t-roc-2024-37-000-km-pequeno-golpe-lateral-1331091303",
+      "title": "VW T-Roc 2024 · 37.000 km · Pequeño golpe lateral",
+      "price": 11499,
       "site": "apify_wallapop",
       "search_label": "Wallapop T-Roc <33000€",
-      "date": "2026-12-02T03:53:13.715665+00:00"
+      "date": "2026-12-04T15:37:37.133995+00:00"
     },
     {
-      "id": "df476132e7d5f6e2",
-      "url": "https://es.wallapop.com/item/aletin-del-izq-2ga854731-volkswagen-t-roc-96417-1329654872",
-      "title": "Aletín del izq 2ga854731 volkswagen t-roc * 96417",
-      "price": 60.5,
+      "id": "2f25e585ebfccdca",
+      "url": "https://es.wallapop.com/item/aletin-2ga854819-volkswagen-t-roc-dark-1-16v-15326-1330526721",
+      "title": "Aletín 2ga854819 volkswagen t-roc dark 1 16v 15326",
+      "price": 69.56,
       "site": "apify_wallapop",
       "search_label": "Wallapop T-Roc <33000€",
-      "date": "2026-12-02T03:53:13.715670+00:00"
+      "date": "2026-12-04T15:37:37.134001+00:00"
     },
     {
-      "id": "4b1713ec9c96f598",
-      "url": "https://es.wallapop.com/item/soporte-motor-volkswagen-94046-5q0199555ad-t-roc-1329602593",
-      "title": "Soporte motor volkswagen 94046 5q0199555ad t-roc *",
-      "price": 41.14,
+      "id": "3a73ee8c1efba237",
+      "url": "https://es.wallapop.com/item/paragolpes-delantero-superior-imprimado-para-volkswagen-t-roc-2017-1330493402",
+      "title": "Paragolpes Delantero Superior Imprimado para Volkswagen T-ROC 2017",
+      "price": 97,
       "site": "apify_wallapop",
       "search_label": "Wallapop T-Roc <33000€",
-      "date": "2026-12-02T03:53:13.715675+00:00"
+      "date": "2026-12-04T15:37:37.134008+00:00"
     },
     {
-      "id": "5e55860f301c440f",
-      "url": "https://es.wallapop.com/item/96420-aletin-del-der-2ga854732-volkswagen-t-roc-1329656711",
-      "title": "96420 aletín del der 2ga854732 volkswagen t-roc *",
-      "price": 60.5,
+      "id": "6485b6a790f5b6c6",
+      "url": "https://es.wallapop.com/item/volkswagen-2ga839462g-elevalunas-t-roc-2885081-1330680875",
+      "title": "Volkswagen 2ga839462g elevalunas t-roc 2885081",
+      "price": 76.16,
       "site": "apify_wallapop",
       "search_label": "Wallapop T-Roc <33000€",
-      "date": "2026-12-02T03:53:13.715680+00:00"
+      "date": "2026-12-04T15:37:37.134014+00:00"
     },
     {
-      "id": "07fe5d2e26534651",
-      "url": "https://es.wallapop.com/item/aforador-volkswagen-5q0919673j-t-roc-94073-1329599832",
-      "title": "Aforador volkswagen 5q0919673j t-roc * 94073",
-      "price": 66.55,
+      "id": "749df384c96f2c88",
+      "url": "https://es.wallapop.com/item/cristal-retrovisor-derecho-termico-convexo-con-angulo-muerto-para-volkswagen-t-roc-2017-1330493354",
+      "title": "Cristal Retrovisor Derecho Termico, Convexo, Con Angulo Muerto para Volkswagen T-ROC 2017",
+      "price": 48,
       "site": "apify_wallapop",
       "search_label": "Wallapop T-Roc <33000€",
-      "date": "2026-12-02T03:53:13.715685+00:00"
+      "date": "2026-12-04T15:37:37.134026+00:00"
     },
     {
-      "id": "e6a23d83094ef58c",
-      "url": "https://es.wallapop.com/item/94035-unidad-de-3q0906121b-volkswagen-t-roc-1329580618",
-      "title": "94035 unidad de 3q0906121b volkswagen t-roc *",
-      "price": 55.66,
+      "id": "cdc1f1a11977d5e4",
+      "url": "https://es.wallapop.com/item/moldura-paragolpes-delantero-cromado-para-volkswagen-t-roc-2017-1330493449",
+      "title": "Moldura Paragolpes Delantero (Cromado) para Volkswagen T-ROC 2017",
+      "price": 57,
       "site": "apify_wallapop",
       "search_label": "Wallapop T-Roc <33000€",
-      "date": "2026-12-02T03:53:13.715689+00:00"
-    },
-    {
-      "id": "9cbc7dead33e7304",
-      "url": "https://es.wallapop.com/item/volkswagen-t-roc-edition-2-0-tdi-85kw-115cv-1330295300",
-      "title": "Volkswagen T-Roc Edition 2.0 TDI 85kW (115CV)",
-      "price": 16290,
-      "site": "apify_wallapop",
-      "search_label": "Wallapop T-Roc <33000€",
-      "date": "2026-12-02T03:53:13.715695+00:00"
+      "date": "2026-12-04T15:37:37.134032+00:00"
     }
   ],
-  "last_run": "2026-12-02T03:53:13.715707+00:00",
+  "last_run": "2026-12-04T15:37:37.134048+00:00",
   "run_history": [
     {
       "date": "2026-07-05T10:51:21.647876+00:00",
@@ -54330,6 +55285,11 @@
       "date": "2026-12-02T03:53:13.715707+00:00",
       "events": [],
       "new_count": 53
+    },
+    {
+      "date": "2026-12-04T15:37:37.134048+00:00",
+      "events": [],
+      "new_count": 52
     }
   ]
 }
